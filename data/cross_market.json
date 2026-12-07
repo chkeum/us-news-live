@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-07T01:20:37.575160+00:00",
+  "fetched_at": "2026-12-07T05:04:46.595755+00:00",
   "us_mood_score": 21,
-  "kr_mood_score": 36,
+  "kr_mood_score": 53,
   "us_mood": "bearish",
-  "kr_mood": "bearish",
+  "kr_mood": "neutral",
   "predictions": [
     {
       "us_ticker": "NVDA",
@@ -36,10 +36,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.72,
       "predicted_kr_pct": -5.62,
-      "actual_kr_pct": -2.11,
+      "actual_kr_pct": -0.64,
       "reason": "HBM3E/HBM4 공급 메인 파트너",
       "us_price": 138.81,
-      "kr_price": 1226500.0
+      "kr_price": 1245000.0
     },
     {
       "us_ticker": "AMD",
@@ -60,10 +60,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.58,
       "predicted_kr_pct": -4.65,
-      "actual_kr_pct": -2.11,
+      "actual_kr_pct": -0.64,
       "reason": "MI355X용 HBM 공급",
       "us_price": 451.14,
-      "kr_price": 1226500.0
+      "kr_price": 1245000.0
     },
     {
       "us_ticker": "AVGO",
@@ -84,10 +84,10 @@
       "kr_name": "삼성전자",
       "beta": 0.52,
       "predicted_kr_pct": -4.06,
-      "actual_kr_pct": -1.69,
+      "actual_kr_pct": -0.87,
       "reason": "HBM 공급사, AI 반도체 연동",
       "us_price": 138.81,
-      "kr_price": 185600.0
+      "kr_price": 187150.0
     },
     {
       "us_ticker": "MRVL",
@@ -120,10 +120,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.42,
       "predicted_kr_pct": -3.28,
-      "actual_kr_pct": -2.11,
+      "actual_kr_pct": -0.64,
       "reason": "네트워킹 반도체 HBM 연동",
       "us_price": 317.18,
-      "kr_price": 1226500.0
+      "kr_price": 1245000.0
     },
     {
       "us_ticker": "MSTR",
@@ -144,10 +144,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.45,
       "predicted_kr_pct": -2.66,
-      "actual_kr_pct": -2.11,
+      "actual_kr_pct": -0.64,
       "reason": "커스텀 실리콘 테마 연동",
       "us_price": 151.91,
-      "kr_price": 1226500.0
+      "kr_price": 1245000.0
     },
     {
       "us_ticker": "TSLA",
@@ -156,10 +156,10 @@
       "kr_name": "LG에너지솔루션",
       "beta": 0.68,
       "predicted_kr_pct": -2.26,
-      "actual_kr_pct": -3.38,
+      "actual_kr_pct": -1.77,
       "reason": "Tesla 4680 셀 공급",
       "us_price": 410.65,
-      "kr_price": 300000.0
+      "kr_price": 305000.0
     },
     {
       "us_ticker": "TSLA",
@@ -168,10 +168,10 @@
       "kr_name": "에코프로비엠",
       "beta": 0.62,
       "predicted_kr_pct": -2.06,
-      "actual_kr_pct": -2.58,
+      "actual_kr_pct": -1.68,
       "reason": "NCA 양극재 공급",
       "us_price": 410.65,
-      "kr_price": 86800.0
+      "kr_price": 87600.0
     },
     {
       "us_ticker": "MSTR",
@@ -228,10 +228,10 @@
       "kr_name": "NAVER",
       "beta": 0.35,
       "predicted_kr_pct": -1.28,
-      "actual_kr_pct": -0.37,
+      "actual_kr_pct": -0.12,
       "reason": "클라우드·AI 엔터프라이즈",
       "us_price": 450,
-      "kr_price": 161600.0
+      "kr_price": 162000.0
     },
     {
       "us_ticker": "MSFT",
@@ -240,10 +240,10 @@
       "kr_name": "카카오",
       "beta": 0.32,
       "predicted_kr_pct": -1.17,
-      "actual_kr_pct": 1.81,
+      "actual_kr_pct": 1.97,
       "reason": "클라우드 Azure 파트너십",
       "us_price": 450,
-      "kr_price": 31000.0
+      "kr_price": 31050.0
     }
   ],
   "sector_coupling": [
@@ -265,7 +265,7 @@
         "042700",
         "007660"
       ],
-      "kr_actual_avg_pct": -1.9,
+      "kr_actual_avg_pct": -0.76,
       "beta": 0.65,
       "predicted_kr_avg_pct": -4.8,
       "lag_hours": 8
@@ -284,7 +284,7 @@
         "066970",
         "006400"
       ],
-      "kr_actual_avg_pct": -2.98,
+      "kr_actual_avg_pct": -1.73,
       "beta": 0.58,
       "predicted_kr_avg_pct": -1.93,
       "lag_hours": 8
@@ -303,7 +303,7 @@
         "035420",
         "035720"
       ],
-      "kr_actual_avg_pct": 0.72,
+      "kr_actual_avg_pct": 0.93,
       "beta": 0.38,
       "predicted_kr_avg_pct": -0.74,
       "lag_hours": 8
@@ -352,12 +352,12 @@
       ]
     },
     {
-      "ticker": "MSFT",
-      "title": "OpenAI’s CFO Annualized Its Ad Revenue Off “One Day.” That’s a Problem for Microsoft’s Biggest AI Stake",
-      "title_kr": "OpenAI의 CFO는 연간 광고 수익을 \"1일\"로 줄였습니다. 이는 Microsoft의 가장 큰 AI 지분에 대한 문제입니다.",
+      "ticker": "GOOGL",
+      "title": "Why One Wall Street Analyst Sees 60% Upside in Broadcom",
+      "title_kr": "한 월스트리트 분석가가 Broadcom의 60% 상승 여력을 보는 이유",
       "source": "Yahoo",
-      "published_at": "2026-12-06T08:54:50+00:00",
-      "category": "earnings",
+      "published_at": "2026-12-06T11:32:02+00:00",
+      "category": "analyst",
       "kr_pairs": [
         "NAVER",
         "카카오"
@@ -381,10 +381,10 @@
       "label": "VIX"
     },
     "btc": {
-      "price": 46276.79,
-      "change_pct": 6.26,
+      "price": 47479.67,
+      "change_pct": 7.94,
       "label": "BTC"
     }
   },
-  "summary": "미국 NVDA -7.8% → 한미반도체 개장 하방 압력 예상 (-6.6% 전후). US 무드 21/100, KR 무드 36/100."
+  "summary": "미국 NVDA -7.8% → 한미반도체 개장 하방 압력 예상 (-6.6% 전후). US 무드 21/100, KR 무드 53/100."
 }
