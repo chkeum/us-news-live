@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T21:05:35.195588+00:00",
+  "fetched_at": "2026-12-08T22:46:36.362159+00:00",
   "us_mood_score": 46,
   "kr_mood_score": 86,
   "us_mood": "neutral",
@@ -54,6 +54,18 @@
       "kr_price": 31100.0
     },
     {
+      "us_ticker": "NVDA",
+      "us_change_pct": -0.77,
+      "kr_code": "042700",
+      "kr_name": "한미반도체",
+      "beta": 0.85,
+      "predicted_kr_pct": -0.65,
+      "actual_kr_pct": null,
+      "reason": "HBM TC본더 장비 독점 공급",
+      "us_price": 129.86,
+      "kr_price": null
+    },
+    {
       "us_ticker": "TSLA",
       "us_change_pct": -0.93,
       "kr_code": "373220",
@@ -67,14 +79,14 @@
     },
     {
       "us_ticker": "NVDA",
-      "us_change_pct": -0.72,
-      "kr_code": "042700",
-      "kr_name": "한미반도체",
-      "beta": 0.85,
-      "predicted_kr_pct": -0.61,
+      "us_change_pct": -0.77,
+      "kr_code": "007660",
+      "kr_name": "이수페타시스",
+      "beta": 0.78,
+      "predicted_kr_pct": -0.6,
       "actual_kr_pct": null,
-      "reason": "HBM TC본더 장비 독점 공급",
-      "us_price": 129.93,
+      "reason": "AI GPU용 MLB PCB 공급",
+      "us_price": 129.86,
       "kr_price": null
     },
     {
@@ -103,15 +115,15 @@
     },
     {
       "us_ticker": "NVDA",
-      "us_change_pct": -0.72,
-      "kr_code": "007660",
-      "kr_name": "이수페타시스",
-      "beta": 0.78,
-      "predicted_kr_pct": -0.56,
-      "actual_kr_pct": null,
-      "reason": "AI GPU용 MLB PCB 공급",
-      "us_price": 129.93,
-      "kr_price": null
+      "us_change_pct": -0.77,
+      "kr_code": "000660",
+      "kr_name": "SK하이닉스",
+      "beta": 0.72,
+      "predicted_kr_pct": -0.55,
+      "actual_kr_pct": 2.19,
+      "reason": "HBM3E/HBM4 공급 메인 파트너",
+      "us_price": 129.86,
+      "kr_price": 1261000.0
     },
     {
       "us_ticker": "TSLA",
@@ -136,18 +148,6 @@
       "reason": "TPU 제조 파생",
       "us_price": 284.55,
       "kr_price": null
-    },
-    {
-      "us_ticker": "NVDA",
-      "us_change_pct": -0.72,
-      "kr_code": "000660",
-      "kr_name": "SK하이닉스",
-      "beta": 0.72,
-      "predicted_kr_pct": -0.52,
-      "actual_kr_pct": 2.19,
-      "reason": "HBM3E/HBM4 공급 메인 파트너",
-      "us_price": 129.93,
-      "kr_price": 1261000.0
     },
     {
       "us_ticker": "TSLA",
@@ -222,6 +222,18 @@
       "kr_price": null
     },
     {
+      "us_ticker": "NVDA",
+      "us_change_pct": -0.77,
+      "kr_code": "005930",
+      "kr_name": "삼성전자",
+      "beta": 0.52,
+      "predicted_kr_pct": -0.4,
+      "actual_kr_pct": 0.38,
+      "reason": "HBM 공급사, AI 반도체 연동",
+      "us_price": 129.86,
+      "kr_price": 186200.0
+    },
+    {
       "us_ticker": "GOOGL",
       "us_change_pct": -1.11,
       "kr_code": "035720",
@@ -232,18 +244,6 @@
       "reason": "국내 AI 플랫폼 경쟁",
       "us_price": 284.55,
       "kr_price": 31100.0
-    },
-    {
-      "us_ticker": "NVDA",
-      "us_change_pct": -0.72,
-      "kr_code": "005930",
-      "kr_name": "삼성전자",
-      "beta": 0.52,
-      "predicted_kr_pct": -0.37,
-      "actual_kr_pct": 0.38,
-      "reason": "HBM 공급사, AI 반도체 연동",
-      "us_price": 129.93,
-      "kr_price": 186200.0
     }
   ],
   "sector_coupling": [
@@ -257,7 +257,7 @@
         "MU",
         "INTC"
       ],
-      "us_avg_pct": -0.59,
+      "us_avg_pct": -0.6,
       "kr_sector": "반도체",
       "kr_tickers": [
         "005930",
@@ -267,7 +267,7 @@
       ],
       "kr_actual_avg_pct": 1.28,
       "beta": 0.65,
-      "predicted_kr_avg_pct": -0.38,
+      "predicted_kr_avg_pct": -0.39,
       "lag_hours": 8
     },
     {
@@ -328,6 +328,30 @@
   ],
   "overnight_digest": [
     {
+      "ticker": "NVDA",
+      "title": "Antalpha Platform Holding Company Q3 2026 Earnings Call Summary",
+      "title_kr": "Antalpha 플랫폼 지주 회사 2026년 3분기 실적 요약",
+      "source": "Yahoo",
+      "published_at": "2026-12-08T21:44:59+00:00",
+      "category": "earnings",
+      "kr_pairs": [
+        "SK하이닉스",
+        "한미반도체"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Scott Galloway Says Investors Paid “80 Times Revenue” for SpaceX. Gary Black Calls It Cheaper Than Tesla. Who’s Right?",
+      "title_kr": "Scott Galloway는 투자자들이 SpaceX에 대해 \"80배의 수익\"을 지불했다고 말했습니다. Gary Black은 Tesla보다 저렴하다고 말합니다. 누가 맞나요?",
+      "source": "Yahoo",
+      "published_at": "2026-12-08T20:20:00+00:00",
+      "category": "earnings",
+      "kr_pairs": [
+        "LG에너지솔루션",
+        "에코프로비엠"
+      ]
+    },
+    {
       "ticker": "AMZN",
       "title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants",
       "title_kr": "Amazon.com vs. Walmart: 수익 추세가 투자자에게 거대 소매업체에 대해 알려주는 것",
@@ -337,30 +361,6 @@
       "kr_pairs": [
         "NAVER",
         "삼성전자"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Update: Technology Helps Lift US Equity Indexes as Fed Kicks Off Policy Meeting, Nvidia's Quarterly Filing Deadline Approaches",
-      "title_kr": "업데이트: 연준이 정책 회의를 시작하고 Nvidia의 분기별 신고 마감일이 다가옴에 따라 기술은 미국 주가 지수를 높이는 데 도움이 됩니다.",
-      "source": "Yahoo",
-      "published_at": "2026-12-08T19:19:01+00:00",
-      "category": "earnings",
-      "kr_pairs": [
-        "SK하이닉스",
-        "한미반도체"
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Microsoft Defends AI Spending as Revenue Climbs 18% and Shareholders Reject Proposals",
-      "title_kr": "Microsoft는 수익이 18% 증가하고 주주들이 제안을 거부함에 따라 AI 지출을 방어합니다.",
-      "source": "Yahoo",
-      "published_at": "2026-12-08T19:12:41+00:00",
-      "category": "earnings",
-      "kr_pairs": [
-        "NAVER",
-        "카카오"
       ]
     }
   ],
@@ -376,13 +376,13 @@
       "label": "Nasdaq"
     },
     "vix": {
-      "price": 21.66,
-      "change_pct": -6.88,
+      "price": 21.83,
+      "change_pct": -6.15,
       "label": "VIX"
     },
     "btc": {
-      "price": 47493.2,
-      "change_pct": -0.38,
+      "price": 47555.35,
+      "change_pct": -0.82,
       "label": "BTC"
     }
   },
