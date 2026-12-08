@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-08T00:57:43.083932+00:00",
-  "us_mood_score": 9,
-  "kr_mood_score": 36,
+  "fetched_at": "2026-12-08T08:58:15.867475+00:00",
+  "us_mood_score": 14,
+  "kr_mood_score": 86,
   "us_mood": "bearish",
-  "kr_mood": "bearish",
+  "kr_mood": "bullish",
   "predictions": [
     {
       "us_ticker": "TSLA",
@@ -12,10 +12,10 @@
       "kr_name": "LG에너지솔루션",
       "beta": 0.68,
       "predicted_kr_pct": -7.04,
-      "actual_kr_pct": 4.97,
+      "actual_kr_pct": 7.45,
       "reason": "Tesla 4680 셀 공급",
       "us_price": 368.12,
-      "kr_price": 317000.0
+      "kr_price": 324500.0
     },
     {
       "us_ticker": "TSLA",
@@ -24,10 +24,10 @@
       "kr_name": "에코프로비엠",
       "beta": 0.62,
       "predicted_kr_pct": -6.42,
-      "actual_kr_pct": 4.36,
+      "actual_kr_pct": 11.25,
       "reason": "NCA 양극재 공급",
       "us_price": 368.12,
-      "kr_price": 90900.0
+      "kr_price": 96900.0
     },
     {
       "us_ticker": "TSLA",
@@ -96,10 +96,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.72,
       "predicted_kr_pct": -4.12,
-      "actual_kr_pct": -1.62,
+      "actual_kr_pct": 2.67,
       "reason": "HBM3E/HBM4 공급 메인 파트너",
       "us_price": 130.87,
-      "kr_price": 1214000.0
+      "kr_price": 1267000.0
     },
     {
       "us_ticker": "AMD",
@@ -120,10 +120,10 @@
       "kr_name": "삼성전자",
       "beta": 0.52,
       "predicted_kr_pct": -2.97,
-      "actual_kr_pct": -1.56,
+      "actual_kr_pct": 0.75,
       "reason": "HBM 공급사, AI 반도체 연동",
       "us_price": 130.87,
-      "kr_price": 182600.0
+      "kr_price": 186900.0
     },
     {
       "us_ticker": "AMD",
@@ -132,10 +132,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.58,
       "predicted_kr_pct": -2.89,
-      "actual_kr_pct": -1.62,
+      "actual_kr_pct": 2.67,
       "reason": "MI355X용 HBM 공급",
       "us_price": 428.69,
-      "kr_price": 1214000.0
+      "kr_price": 1267000.0
     },
     {
       "us_ticker": "MRVL",
@@ -168,10 +168,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.45,
       "predicted_kr_pct": -1.54,
-      "actual_kr_pct": -1.62,
+      "actual_kr_pct": 2.67,
       "reason": "커스텀 실리콘 테마 연동",
       "us_price": 146.71,
-      "kr_price": 1214000.0
+      "kr_price": 1267000.0
     },
     {
       "us_ticker": "META",
@@ -180,10 +180,10 @@
       "kr_name": "NAVER",
       "beta": 0.38,
       "predicted_kr_pct": 1.51,
-      "actual_kr_pct": -0.37,
+      "actual_kr_pct": 1.12,
       "reason": "AI 인프라 투자 확대 테마",
       "us_price": 650.6,
-      "kr_price": 160700.0
+      "kr_price": 163100.0
     },
     {
       "us_ticker": "AVGO",
@@ -216,10 +216,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.42,
       "predicted_kr_pct": -0.92,
-      "actual_kr_pct": -1.62,
+      "actual_kr_pct": 2.67,
       "reason": "네트워킹 반도체 HBM 연동",
       "us_price": 310.22,
-      "kr_price": 1214000.0
+      "kr_price": 1267000.0
     },
     {
       "us_ticker": "MSFT",
@@ -228,10 +228,10 @@
       "kr_name": "NAVER",
       "beta": 0.35,
       "predicted_kr_pct": 0.66,
-      "actual_kr_pct": -0.37,
+      "actual_kr_pct": 1.12,
       "reason": "클라우드·AI 엔터프라이즈",
       "us_price": 458.57,
-      "kr_price": 160700.0
+      "kr_price": 163100.0
     },
     {
       "us_ticker": "MSFT",
@@ -240,10 +240,10 @@
       "kr_name": "카카오",
       "beta": 0.32,
       "predicted_kr_pct": 0.61,
-      "actual_kr_pct": 0.08,
+      "actual_kr_pct": 1.13,
       "reason": "클라우드 Azure 파트너십",
       "us_price": 458.57,
-      "kr_price": 30875.0
+      "kr_price": 31200.0
     }
   ],
   "sector_coupling": [
@@ -265,7 +265,7 @@
         "042700",
         "007660"
       ],
-      "kr_actual_avg_pct": -1.59,
+      "kr_actual_avg_pct": 1.71,
       "beta": 0.65,
       "predicted_kr_avg_pct": -2.65,
       "lag_hours": 8
@@ -284,7 +284,7 @@
         "066970",
         "006400"
       ],
-      "kr_actual_avg_pct": 4.67,
+      "kr_actual_avg_pct": 9.35,
       "beta": 0.58,
       "predicted_kr_avg_pct": -6.01,
       "lag_hours": 8
@@ -303,7 +303,7 @@
         "035420",
         "035720"
       ],
-      "kr_actual_avg_pct": -0.14,
+      "kr_actual_avg_pct": 1.12,
       "beta": 0.38,
       "predicted_kr_avg_pct": 0.66,
       "lag_hours": 8
@@ -329,10 +329,10 @@
   "overnight_digest": [
     {
       "ticker": "TSLA",
-      "title": "Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
-      "title_kr": "Electrek에 따르면 Tesla의 29,990달러짜리 Cybercab은 \"월 299달러 구독으로만 움직입니다.\" 소비자의 문제, 테슬라의 반복적인 수익",
+      "title": "TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings",
+      "title_kr": "TSLA 주식은 하룻밤 사이에 녹색으로 변합니다: Tesla의 가격표가 SpaceX 합병을 지연시킨 것으로 알려짐 — ARK는 수익 후 회담 재개를 봅니다",
       "source": "Yahoo",
-      "published_at": "2026-12-07T23:39:51+00:00",
+      "published_at": "2026-12-08T04:36:50+00:00",
       "category": "earnings",
       "kr_pairs": [
         "LG에너지솔루션",
@@ -352,15 +352,15 @@
       ]
     },
     {
-      "ticker": "AVGO",
-      "title": "Key earnings reports to watch this week: Broadcom, Adobe and more",
-      "title_kr": "이번 주 주목해야 할 주요 수익 보고서: Broadcom, Adobe 등",
+      "ticker": "MRVL",
+      "title": "2 AI Stocks to Buy After Earnings: MRVL, NTAP",
+      "title_kr": "수익 후 매수할 AI 주식 2개: MRVL, NTAP",
       "source": "Yahoo",
-      "published_at": "2026-12-07T21:22:38+00:00",
+      "published_at": "2026-12-07T22:50:00+00:00",
       "category": "earnings",
       "kr_pairs": [
-        "한미반도체",
-        "SK하이닉스"
+        "SK하이닉스",
+        "한미반도체"
       ]
     }
   ],
@@ -376,15 +376,15 @@
       "label": "Nasdaq"
     },
     "vix": {
-      "price": 23.26,
-      "change_pct": 7.34,
+      "price": 22.37,
+      "change_pct": -3.83,
       "label": "VIX"
     },
     "btc": {
-      "price": 47036.33,
-      "change_pct": 1.63,
+      "price": 47823.68,
+      "change_pct": -1.6,
       "label": "BTC"
     }
   },
-  "summary": "미국 TSLA -10.4% → LG에너지솔루션 개장 하방 압력 예상 (-7.0% 전후). US 무드 9/100, KR 무드 36/100."
+  "summary": "미국 TSLA -10.4% → LG에너지솔루션 개장 하방 압력 예상 (-7.0% 전후). US 무드 14/100, KR 무드 86/100."
 }
