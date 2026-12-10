@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-10T01:56:14.311313+00:00",
-  "us_mood_score": 61,
-  "kr_mood_score": 58,
+  "fetched_at": "2026-12-10T11:59:01.398080+00:00",
+  "us_mood_score": 57,
+  "kr_mood_score": 71,
   "us_mood": "neutral",
-  "kr_mood": "neutral",
+  "kr_mood": "bullish",
   "predictions": [
     {
       "us_ticker": "MSTR",
@@ -48,10 +48,10 @@
       "kr_name": "LG에너지솔루션",
       "beta": 0.68,
       "predicted_kr_pct": -2.92,
-      "actual_kr_pct": 1.8,
+      "actual_kr_pct": 1.65,
       "reason": "Tesla 4680 셀 공급",
       "us_price": 349.02,
-      "kr_price": 338500.0
+      "kr_price": 338000.0
     },
     {
       "us_ticker": "MRVL",
@@ -72,10 +72,10 @@
       "kr_name": "에코프로비엠",
       "beta": 0.62,
       "predicted_kr_pct": -2.67,
-      "actual_kr_pct": -0.1,
+      "actual_kr_pct": 1.13,
       "reason": "NCA 양극재 공급",
       "us_price": 349.02,
-      "kr_price": 97300.0
+      "kr_price": 98500.0
     },
     {
       "us_ticker": "AMD",
@@ -84,10 +84,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.58,
       "predicted_kr_pct": 2.62,
-      "actual_kr_pct": 2.12,
+      "actual_kr_pct": 1.95,
       "reason": "MI355X용 HBM 공급",
       "us_price": 437.85,
-      "kr_price": 1255000.0
+      "kr_price": 1253000.0
     },
     {
       "us_ticker": "TSLA",
@@ -120,10 +120,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.45,
       "predicted_kr_pct": 2.17,
-      "actual_kr_pct": 2.12,
+      "actual_kr_pct": 1.95,
       "reason": "커스텀 실리콘 테마 연동",
       "us_price": 153.88,
-      "kr_price": 1255000.0
+      "kr_price": 1253000.0
     },
     {
       "us_ticker": "TSLA",
@@ -180,10 +180,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.72,
       "predicted_kr_pct": 1.64,
-      "actual_kr_pct": 2.12,
+      "actual_kr_pct": 1.95,
       "reason": "HBM3E/HBM4 공급 메인 파트너",
       "us_price": 132.82,
-      "kr_price": 1255000.0
+      "kr_price": 1253000.0
     },
     {
       "us_ticker": "MSFT",
@@ -192,10 +192,10 @@
       "kr_name": "NAVER",
       "beta": 0.35,
       "predicted_kr_pct": -1.39,
-      "actual_kr_pct": 0.79,
+      "actual_kr_pct": 0.67,
       "reason": "클라우드·AI 엔터프라이즈",
       "us_price": 457.89,
-      "kr_price": 165000.0
+      "kr_price": 164800.0
     },
     {
       "us_ticker": "MSFT",
@@ -204,10 +204,10 @@
       "kr_name": "카카오",
       "beta": 0.32,
       "predicted_kr_pct": -1.27,
-      "actual_kr_pct": -0.16,
+      "actual_kr_pct": 2.24,
       "reason": "클라우드 Azure 파트너십",
       "us_price": 457.89,
-      "kr_price": 31150.0
+      "kr_price": 31900.0
     },
     {
       "us_ticker": "NVDA",
@@ -216,10 +216,10 @@
       "kr_name": "삼성전자",
       "beta": 0.52,
       "predicted_kr_pct": 1.19,
-      "actual_kr_pct": 1.62,
+      "actual_kr_pct": 2.36,
       "reason": "HBM 공급사, AI 반도체 연동",
       "us_price": 132.82,
-      "kr_price": 185350.0
+      "kr_price": 186700.0
     },
     {
       "us_ticker": "AVGO",
@@ -240,10 +240,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.42,
       "predicted_kr_pct": 0.58,
-      "actual_kr_pct": 2.12,
+      "actual_kr_pct": 1.95,
       "reason": "네트워킹 반도체 HBM 연동",
       "us_price": 316.37,
-      "kr_price": 1255000.0
+      "kr_price": 1253000.0
     }
   ],
   "sector_coupling": [
@@ -265,7 +265,7 @@
         "042700",
         "007660"
       ],
-      "kr_actual_avg_pct": 1.87,
+      "kr_actual_avg_pct": 2.15,
       "beta": 0.65,
       "predicted_kr_avg_pct": 2.11,
       "lag_hours": 8
@@ -284,7 +284,7 @@
         "066970",
         "006400"
       ],
-      "kr_actual_avg_pct": 0.85,
+      "kr_actual_avg_pct": 1.39,
       "beta": 0.58,
       "predicted_kr_avg_pct": -2.49,
       "lag_hours": 8
@@ -303,7 +303,7 @@
         "035420",
         "035720"
       ],
-      "kr_actual_avg_pct": 0.32,
+      "kr_actual_avg_pct": 1.46,
       "beta": 0.38,
       "predicted_kr_avg_pct": -0.65,
       "lag_hours": 8
@@ -329,10 +329,10 @@
   "overnight_digest": [
     {
       "ticker": "NVDA",
-      "title": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
-      "title_kr": "Broadcom Inc. 2026년 4분기 실적 발표: $AVGO 수익 요약, 주식 예측",
+      "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+      "title_kr": "Zacks 수익 추세 하이라이트: Nvidia Micron 및 Alphabet",
       "source": "Yahoo",
-      "published_at": "2026-12-09T23:29:40+00:00",
+      "published_at": "2026-12-10T05:25:00+00:00",
       "category": "earnings",
       "kr_pairs": [
         "SK하이닉스",
@@ -341,10 +341,10 @@
     },
     {
       "ticker": "AVGO",
-      "title": "Broadcom (NASDAQ:AVGO) Rises After In-Line Q4, Solid Q1 Guidance, and $20B Buyback",
-      "title_kr": "Broadcom(NASDAQ:AVGO)은 4분기 인라인, 견고한 1분기 지침 및 200억 달러 규모의 자사주 매입 후 상승",
-      "source": "ChartMill",
-      "published_at": "2026-12-09T23:01:08+00:00",
+      "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+      "title_kr": "SK 하이닉스, 삼성 주가는 마이크론 랠리, 브로드컴 실적을 추적하여 점프",
+      "source": "Yahoo",
+      "published_at": "2026-12-10T05:05:54+00:00",
       "category": "earnings",
       "kr_pairs": [
         "한미반도체",
@@ -352,15 +352,15 @@
       ]
     },
     {
-      "ticker": "MU",
-      "title": "Micron Stock Is Rallying Today — What Top Analysts See Ahead of December 17 Earnings",
-      "title_kr": "Micron 주식이 오늘 반등하고 있습니다. 최고 분석가들이 12월 17일 수익을 앞두고 보는 것",
-      "source": "Yahoo",
-      "published_at": "2026-12-09T22:38:43+00:00",
+      "ticker": "ASTS",
+      "title": "Analysts See AST SpaceMobile Revenue Ramp As Satellite Buildout Expands",
+      "title_kr": "분석가들은 위성 구축이 확장됨에 따라 AST SpaceMobile 수익 증가를 확인합니다.",
+      "source": "SeekingAlpha",
+      "published_at": "2026-12-10T01:55:00+00:00",
       "category": "earnings",
       "kr_pairs": [
-        "SK하이닉스",
-        "삼성전자"
+        "한화시스템",
+        "한화에어로스페이스"
       ]
     }
   ],
@@ -376,15 +376,15 @@
       "label": "Nasdaq"
     },
     "vix": {
-      "price": 20.73,
-      "change_pct": -5.04,
+      "price": 21.39,
+      "change_pct": 3.18,
       "label": "VIX"
     },
     "btc": {
-      "price": 48903.56,
-      "change_pct": 2.49,
+      "price": 48243.23,
+      "change_pct": -0.7,
       "label": "BTC"
     }
   },
-  "summary": "미국 MSTR +8.8% → 위메이드 개장 상방 압력 예상 (+3.1% 전후). US 무드 61/100, KR 무드 58/100."
+  "summary": "미국 MSTR +8.8% → 위메이드 개장 상방 압력 예상 (+3.1% 전후). US 무드 57/100, KR 무드 71/100."
 }
