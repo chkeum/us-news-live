@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T04:57:41.632191+00:00",
+  "fetched_at": "2026-12-13T19:38:35.876078+00:00",
   "sp500": {
     "price": 7066.17,
     "change_pct": -2.64,
@@ -21,8 +21,8 @@
     "label": "VIX"
   },
   "btc": {
-    "price": 48110.44,
-    "change_pct": 1.09,
+    "price": 47979.1,
+    "change_pct": 0.59,
     "label": "BTC"
   },
   "watchlist": {
@@ -70,7 +70,17 @@
   "trending": [
     {
       "ticker": "NVDA",
-      "mentions": 92,
+      "mentions": 86,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "mentions": 24,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "MU",
+      "mentions": 16,
       "surge_pct": 0
     },
     {
@@ -79,43 +89,33 @@
       "surge_pct": 0
     },
     {
-      "ticker": "GOOGL",
-      "mentions": 13,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "MSFT",
-      "mentions": 9,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "AMZN",
-      "mentions": 9,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "AVGO",
+      "ticker": "COIN",
       "mentions": 6,
       "surge_pct": 0
     },
     {
-      "ticker": "META",
-      "mentions": 5,
+      "ticker": "MSFT",
+      "mentions": 6,
       "surge_pct": 0
     },
     {
-      "ticker": "SOFI",
-      "mentions": 5,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "MU",
-      "mentions": 5,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "COIN",
+      "ticker": "AMZN",
       "mentions": 4,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "META",
+      "mentions": 4,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "AVGO",
+      "mentions": 3,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "NBIS",
+      "mentions": 2,
       "surge_pct": 0
     }
   ],
