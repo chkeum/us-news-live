@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-13T19:39:00.292150+00:00",
-  "us_mood_score": 28,
-  "kr_mood_score": 0,
+  "fetched_at": "2026-12-14T08:48:04.315757+00:00",
+  "us_mood_score": 23,
+  "kr_mood_score": 85,
   "us_mood": "bearish",
-  "kr_mood": "bearish",
+  "kr_mood": "bullish",
   "predictions": [
     {
       "us_ticker": "AVGO",
@@ -24,10 +24,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.42,
       "predicted_kr_pct": 3.66,
-      "actual_kr_pct": -5.84,
+      "actual_kr_pct": 2.4,
       "reason": "네트워킹 반도체 HBM 연동",
       "us_price": 350.8,
-      "kr_price": 1194000.0
+      "kr_price": 1193000.0
     },
     {
       "us_ticker": "MSTR",
@@ -48,10 +48,10 @@
       "kr_name": "NAVER",
       "beta": 0.38,
       "predicted_kr_pct": 2.22,
-      "actual_kr_pct": -2.55,
+      "actual_kr_pct": 0.44,
       "reason": "AI 인프라 투자 확대 테마",
       "us_price": 687.34,
-      "kr_price": 160300.0
+      "kr_price": 159700.0
     },
     {
       "us_ticker": "AMD",
@@ -72,10 +72,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.58,
       "predicted_kr_pct": 1.83,
-      "actual_kr_pct": -5.84,
+      "actual_kr_pct": 2.4,
       "reason": "MI355X용 HBM 공급",
       "us_price": 420.28,
-      "kr_price": 1194000.0
+      "kr_price": 1193000.0
     },
     {
       "us_ticker": "META",
@@ -156,10 +156,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.45,
       "predicted_kr_pct": 1.14,
-      "actual_kr_pct": -5.84,
+      "actual_kr_pct": 2.4,
       "reason": "커스텀 실리콘 테마 연동",
       "us_price": 148.86,
-      "kr_price": 1194000.0
+      "kr_price": 1193000.0
     },
     {
       "us_ticker": "NVDA",
@@ -168,10 +168,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.72,
       "predicted_kr_pct": 1.12,
-      "actual_kr_pct": -5.84,
+      "actual_kr_pct": 2.4,
       "reason": "HBM3E/HBM4 공급 메인 파트너",
       "us_price": 127.53,
-      "kr_price": 1194000.0
+      "kr_price": 1193000.0
     },
     {
       "us_ticker": "NVDA",
@@ -180,10 +180,10 @@
       "kr_name": "삼성전자",
       "beta": 0.52,
       "predicted_kr_pct": 0.81,
-      "actual_kr_pct": -3.96,
+      "actual_kr_pct": 0.23,
       "reason": "HBM 공급사, AI 반도체 연동",
       "us_price": 127.53,
-      "kr_price": 179500.0
+      "kr_price": 176300.0
     },
     {
       "us_ticker": "GOOGL",
@@ -204,10 +204,10 @@
       "kr_name": "NAVER",
       "beta": 0.42,
       "predicted_kr_pct": -0.48,
-      "actual_kr_pct": -2.55,
+      "actual_kr_pct": 0.44,
       "reason": "Gemini 대비 독립 AI 엔진 HyperCLOVA X",
       "us_price": 268.85,
-      "kr_price": 160300.0
+      "kr_price": 159700.0
     },
     {
       "us_ticker": "GOOGL",
@@ -216,10 +216,10 @@
       "kr_name": "카카오",
       "beta": 0.35,
       "predicted_kr_pct": -0.4,
-      "actual_kr_pct": -4.06,
+      "actual_kr_pct": 5.27,
       "reason": "국내 AI 플랫폼 경쟁",
       "us_price": 268.85,
-      "kr_price": 30700.0
+      "kr_price": 31950.0
     },
     {
       "us_ticker": "AMZN",
@@ -228,10 +228,10 @@
       "kr_name": "NAVER",
       "beta": 0.3,
       "predicted_kr_pct": 0.3,
-      "actual_kr_pct": -2.55,
+      "actual_kr_pct": 0.44,
       "reason": "커머스·클라우드 동행",
       "us_price": 252.39,
-      "kr_price": 160300.0
+      "kr_price": 159700.0
     },
     {
       "us_ticker": "AMZN",
@@ -240,10 +240,10 @@
       "kr_name": "삼성전자",
       "beta": 0.28,
       "predicted_kr_pct": 0.28,
-      "actual_kr_pct": -3.96,
+      "actual_kr_pct": 0.23,
       "reason": "AWS Trainium3 → HBM 수요",
       "us_price": 252.39,
-      "kr_price": 179500.0
+      "kr_price": 176300.0
     }
   ],
   "sector_coupling": [
@@ -265,7 +265,7 @@
         "042700",
         "007660"
       ],
-      "kr_actual_avg_pct": -4.9,
+      "kr_actual_avg_pct": 1.31,
       "beta": 0.65,
       "predicted_kr_avg_pct": 2.6,
       "lag_hours": 8
@@ -284,7 +284,7 @@
         "066970",
         "006400"
       ],
-      "kr_actual_avg_pct": -2.65,
+      "kr_actual_avg_pct": 5.04,
       "beta": 0.58,
       "predicted_kr_avg_pct": 0.21,
       "lag_hours": 8
@@ -303,7 +303,7 @@
         "035420",
         "035720"
       ],
-      "kr_actual_avg_pct": -3.3,
+      "kr_actual_avg_pct": 2.85,
       "beta": 0.38,
       "predicted_kr_avg_pct": 0.51,
       "lag_hours": 8
@@ -328,23 +328,11 @@
   ],
   "overnight_digest": [
     {
-      "ticker": "MU",
-      "title": "SLC NAND “Could Start to Drive Maybe Tens of Exabytes” of Demand, Says Sandisk’s CEO. Flash Supply Could Get Tighter",
-      "title_kr": "SLC NAND는 \"아마도 수십 엑사바이트에 달하는 수요를 창출할 수 있을 것\"이라고 Sandisk의 CEO는 말합니다. 플래시 공급이 더욱 부족해질 수 있음",
-      "source": "Yahoo",
-      "published_at": "2026-12-13T12:06:38+00:00",
-      "category": "breaking",
-      "kr_pairs": [
-        "SK하이닉스",
-        "삼성전자"
-      ]
-    },
-    {
       "ticker": "NVDA",
-      "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
-      "title_kr": "Rick Rieder에 따르면 \"수익 성장의 92%\"는 20개의 이름을 통해 이루어집니다. Nvidia가 지수를 보유합니다. 마이크로소프트가 지불한다",
+      "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst",
+      "title_kr": "Nvidia는 반도체 산업의 바닥을 돕기 위해 2027년에 지침을 낮춰야 한다고 Klay Group 분석가가 말했습니다.",
       "source": "Yahoo",
-      "published_at": "2026-12-13T17:20:49+00:00",
+      "published_at": "2026-12-14T07:55:44+00:00",
       "category": "earnings",
       "kr_pairs": [
         "SK하이닉스",
@@ -352,15 +340,27 @@
       ]
     },
     {
-      "ticker": "GOOGL",
-      "title": "More Revenue, Not More 15s: Google’s Sandhu on Streaming’s Ad Load Puzzle",
-      "title_kr": "15세가 아닌 더 많은 수익: 스트리밍의 광고 로드 퍼즐에 대한 Google의 Sandhu",
+      "ticker": "AAPL",
+      "title": "Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants",
+      "title_kr": "Apple 대 Intel: 수익 추세를 통해 투자자들에게 이러한 거대 기술 기업에 대해 알려주는 내용은 다음과 같습니다.",
       "source": "Yahoo",
-      "published_at": "2026-12-13T16:48:07+00:00",
+      "published_at": "2026-12-14T02:06:30+00:00",
       "category": "earnings",
       "kr_pairs": [
-        "NAVER",
-        "카카오"
+        "삼성전자",
+        "SK하이닉스"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "title": "For Now, Take The 2027 Expected S&P 500 EPS And Revenue Growth Rates With A Grain Of Salt",
+      "title_kr": "지금은 2027년 예상되는 S&P 500 EPS와 수익 성장률을 소금 한 알씩 살펴보세요.",
+      "source": "SeekingAlpha",
+      "published_at": "2026-12-14T00:50:00+00:00",
+      "category": "earnings",
+      "kr_pairs": [
+        "SK하이닉스",
+        "삼성전자"
       ]
     }
   ],
@@ -376,15 +376,15 @@
       "label": "Nasdaq"
     },
     "vix": {
-      "price": 23.25,
-      "change_pct": -11.36,
+      "price": 22.91,
+      "change_pct": -1.46,
       "label": "VIX"
     },
     "btc": {
-      "price": 47979.1,
-      "change_pct": 0.59,
+      "price": 46935.92,
+      "change_pct": -3.04,
       "label": "BTC"
     }
   },
-  "summary": "미국 AVGO +8.7% → 한미반도체 개장 상방 압력 예상 (+4.8% 전후). US 무드 28/100, KR 무드 0/100."
+  "summary": "미국 AVGO +8.7% → 한미반도체 개장 상방 압력 예상 (+4.8% 전후). US 무드 23/100, KR 무드 85/100."
 }
