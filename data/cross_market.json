@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T08:51:02.871791+00:00",
+  "fetched_at": "2026-12-15T09:06:40.894091+00:00",
   "us_mood_score": 46,
   "kr_mood_score": 40,
   "us_mood": "neutral",
@@ -48,10 +48,10 @@
       "kr_name": "에코프로비엠",
       "beta": 0.62,
       "predicted_kr_pct": 2.38,
-      "actual_kr_pct": -2.55,
+      "actual_kr_pct": -2.34,
       "reason": "NCA 양극재 공급",
       "us_price": 362.57,
-      "kr_price": 95700.0
+      "kr_price": 95900.0
     },
     {
       "us_ticker": "TSLA",
@@ -72,10 +72,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.72,
       "predicted_kr_pct": -2.21,
-      "actual_kr_pct": -2.85,
+      "actual_kr_pct": -2.69,
       "reason": "HBM3E/HBM4 공급 메인 파트너",
       "us_price": 123.62,
-      "kr_price": 1157000.0
+      "kr_price": 1159000.0
     },
     {
       "us_ticker": "TSLA",
@@ -120,10 +120,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.58,
       "predicted_kr_pct": -1.62,
-      "actual_kr_pct": -2.85,
+      "actual_kr_pct": -2.69,
       "reason": "MI355X용 HBM 공급",
       "us_price": 408.5,
-      "kr_price": 1157000.0
+      "kr_price": 1159000.0
     },
     {
       "us_ticker": "NVDA",
@@ -132,10 +132,10 @@
       "kr_name": "삼성전자",
       "beta": 0.52,
       "predicted_kr_pct": -1.6,
-      "actual_kr_pct": -1.54,
+      "actual_kr_pct": -1.31,
       "reason": "HBM 공급사, AI 반도체 연동",
       "us_price": 123.62,
-      "kr_price": 172800.0
+      "kr_price": 173200.0
     },
     {
       "us_ticker": "META",
@@ -144,10 +144,10 @@
       "kr_name": "NAVER",
       "beta": 0.38,
       "predicted_kr_pct": -1.56,
-      "actual_kr_pct": -2.51,
+      "actual_kr_pct": -2.44,
       "reason": "AI 인프라 투자 확대 테마",
       "us_price": 659.14,
-      "kr_price": 155600.0
+      "kr_price": 155700.0
     },
     {
       "us_ticker": "META",
@@ -168,10 +168,10 @@
       "kr_name": "NAVER",
       "beta": 0.35,
       "predicted_kr_pct": -0.93,
-      "actual_kr_pct": -2.51,
+      "actual_kr_pct": -2.44,
       "reason": "클라우드·AI 엔터프라이즈",
       "us_price": 428.19,
-      "kr_price": 155600.0
+      "kr_price": 155700.0
     },
     {
       "us_ticker": "MSFT",
@@ -240,10 +240,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.45,
       "predicted_kr_pct": -0.41,
-      "actual_kr_pct": -2.85,
+      "actual_kr_pct": -2.69,
       "reason": "커스텀 실리콘 테마 연동",
       "us_price": 147.51,
-      "kr_price": 1157000.0
+      "kr_price": 1159000.0
     }
   ],
   "sector_coupling": [
@@ -265,7 +265,7 @@
         "042700",
         "007660"
       ],
-      "kr_actual_avg_pct": -2.2,
+      "kr_actual_avg_pct": -2.0,
       "beta": 0.65,
       "predicted_kr_avg_pct": -1.23,
       "lag_hours": 8
@@ -284,7 +284,7 @@
         "066970",
         "006400"
       ],
-      "kr_actual_avg_pct": -1.06,
+      "kr_actual_avg_pct": -0.95,
       "beta": 0.58,
       "predicted_kr_avg_pct": 2.23,
       "lag_hours": 8
@@ -303,7 +303,7 @@
         "035420",
         "035720"
       ],
-      "kr_actual_avg_pct": -1.88,
+      "kr_actual_avg_pct": -1.85,
       "beta": 0.38,
       "predicted_kr_avg_pct": -0.69,
       "lag_hours": 8
@@ -376,13 +376,13 @@
       "label": "Nasdaq"
     },
     "vix": {
-      "price": 23.57,
-      "change_pct": -4.23,
+      "price": 23.75,
+      "change_pct": -3.49,
       "label": "VIX"
     },
     "btc": {
-      "price": 44667.58,
-      "change_pct": -4.96,
+      "price": 44664.17,
+      "change_pct": -4.61,
       "label": "BTC"
     }
   },
