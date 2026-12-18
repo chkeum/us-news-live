@@ -1,105 +1,100 @@
 {
-  "fetched_at": "2026-12-18T17:04:14.941147+00:00",
+  "fetched_at": "2026-12-18T21:03:13.463094+00:00",
   "sp500": {
-    "price": 7312.65,
-    "change_pct": 4.85,
+    "price": 7301.55,
+    "change_pct": 4.7,
     "label": "S&P 500"
   },
   "nasdaq": {
-    "price": 24807.29,
-    "change_pct": 5.79,
+    "price": 24888.18,
+    "change_pct": 6.14,
     "label": "Nasdaq"
   },
   "dow": {
-    "price": 49815.14,
-    "change_pct": 3.96,
+    "price": 49575.04,
+    "change_pct": 3.46,
     "label": "Dow"
   },
   "vix": {
-    "price": 18.01,
-    "change_pct": -11.63,
+    "price": 17.53,
+    "change_pct": -13.98,
     "label": "VIX"
   },
   "btc": {
-    "price": 45556.54,
-    "change_pct": -0.84,
+    "price": 45622.69,
+    "change_pct": -1.13,
     "label": "BTC"
   },
   "watchlist": {
     "NVDA": {
-      "price": 138.81,
-      "change_pct": 0.75
+      "price": 141.22,
+      "change_pct": 2.5
     },
     "MRVL": {
-      "price": 175.17,
-      "change_pct": -0.86
+      "price": 175.2,
+      "change_pct": -0.84
     },
     "TSLA": {
-      "price": 391.58,
-      "change_pct": 4.14
+      "price": 393.4,
+      "change_pct": 4.62
     },
     "MSTR": {
-      "price": 58.17,
-      "change_pct": -1.07
+      "price": 59.15,
+      "change_pct": 0.6
     },
     "GOOGL": {
-      "price": 281.82,
-      "change_pct": 0.68
+      "price": 282.49,
+      "change_pct": 0.92
     },
     "AMD": {
-      "price": 513.26,
-      "change_pct": 1.2
+      "price": 512.84,
+      "change_pct": 1.12
     },
     "META": {
-      "price": 714.32,
-      "change_pct": 1.49
+      "price": 712.46,
+      "change_pct": 1.23
     },
     "MSFT": {
-      "price": 449.4,
-      "change_pct": 2.32
+      "price": 452.15,
+      "change_pct": 2.95
     },
     "AMZN": {
-      "price": 265.94,
-      "change_pct": 2.51
+      "price": 264.38,
+      "change_pct": 1.91
     },
     "AVGO": {
-      "price": 393.41,
-      "change_pct": 1.12
+      "price": 391.05,
+      "change_pct": 0.51
     }
   },
   "trending": [
     {
       "ticker": "NVDA",
-      "mentions": 49,
+      "mentions": 45,
       "surge_pct": 0
     },
     {
       "ticker": "MU",
-      "mentions": 27,
+      "mentions": 32,
       "surge_pct": 0
     },
     {
       "ticker": "GOOGL",
-      "mentions": 20,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "MSFT",
-      "mentions": 17,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "TSLA",
-      "mentions": 12,
+      "mentions": 23,
       "surge_pct": 0
     },
     {
       "ticker": "AMZN",
-      "mentions": 12,
+      "mentions": 14,
       "surge_pct": 0
     },
     {
-      "ticker": "MSTR",
+      "ticker": "MSFT",
+      "mentions": 11,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "TSLA",
       "mentions": 10,
       "surge_pct": 0
     },
@@ -110,16 +105,21 @@
     },
     {
       "ticker": "META",
-      "mentions": 6,
+      "mentions": 8,
       "surge_pct": 0
     },
     {
       "ticker": "COIN",
+      "mentions": 6,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "MSTR",
       "mentions": 5,
       "surge_pct": 0
     }
   ],
   "mood_score": 100,
   "mood": "bullish",
-  "mood_summary": "S&P +4.85% · Nasdaq +5.79%"
+  "mood_summary": "S&P +4.70% · Nasdaq +6.14%"
 }
