@@ -28,6 +28,20 @@
       "summary_kr": "화이자의 2027년 가이던스에도 불구하고 장기적인 논제는 그대로 유지됩니다."
     },
     {
+      "id": "f_d3454c64fb8ac0",
+      "provider": "finnhub",
+      "ticker": "NVDA",
+      "category": "earnings",
+      "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
+      "summary": "Elon Musk's calls rarely pan out on time.",
+      "url": "https://finnhub.io/api/news?id=3c68e4945621eb72b3066acc0206b1f99165d66399c8e39bc58f86d2352fb302",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T21:35:02+00:00",
+      "change_pct": 2.5,
+      "title_kr": "Elon Musk는 SpaceX가 2027년에 연간 최대 1조 달러의 매출을 올릴 수 있을 것으로 예측합니다. 이것이 투자자에게 의미하는 바는 다음과 같습니다.",
+      "summary_kr": "Elon Musk의 통화는 제 시간에 끝나는 경우가 거의 없습니다."
+    },
+    {
       "id": "f_34cedf14687bb4",
       "provider": "finnhub",
       "ticker": "MU",
@@ -36,7 +50,9 @@
       "summary": "Here is what Bank of America says could happen to Micron shares next.",
       "url": "https://finnhub.io/api/news?id=7b4c3492addcd9bceb2bb17aa015cdeeb42880bb805f7ae3302ed32488496fce",
       "source": "Yahoo",
-      "published_at": "2026-12-19T19:03:00+00:00"
+      "published_at": "2026-12-19T19:03:00+00:00",
+      "title_kr": "Bank of America, 실적 발표 후 마이크론 주가 목표 재설정",
+      "summary_kr": "다음은 Bank of America가 다음에 Micron 주식에 일어날 수 있다고 말하는 것입니다."
     },
     {
       "id": "f_7dbfc852dc3a47",
@@ -48,7 +64,9 @@
       "url": "https://finnhub.io/api/news?id=691d7e0c56905e633ad99335352f853cd7d0b64d17f900b970b671a062acdb2b",
       "source": "Yahoo",
       "published_at": "2026-12-19T18:08:14+00:00",
-      "change_pct": 2.5
+      "change_pct": 2.5,
+      "title_kr": "대뇌는 한 달 만에 51% 증가했습니다. 2027년에는 정말 \"3배 수익\"이 가능할까요?",
+      "summary_kr": "주요 내용Cerebras 주가는 Nvidia와의 다년간의 추론 파트너십과 Susquehanna의 새로운 긍정적 평가에 힘입어 지난 달에 51% 상승했습니다. Nvidia가 라이벌에서 파트너로 전환하고 2027년 Oracle 클라우드 출시로 Cerebras는 더 많은 기회를 얻을 수 있습니다."
     },
     {
       "id": "f_506d066a8de798",
@@ -155,21 +173,9 @@
       "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra said China is a single-digit share of Micron’s revenue in fiscal 2027, down from double digits a year earlier. Alibaba and Tencent are reportedly pushing to shrink their memory contracts with another memory supplier, so the cuts China is seeking fall mainly on that supplier and Samsung.",
       "url": "https://finnhub.io/api/news?id=5e7d6f4974efd89a473228829fce92c9437061d9794704038e599845ce16faee",
       "source": "Yahoo",
-      "published_at": "2026-12-19T19:21:03+00:00"
-    },
-    {
-      "id": "f_3dbc3a00332cc0",
-      "provider": "finnhub",
-      "ticker": "TSLA",
-      "category": "earnings",
-      "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
-      "summary": "Elon Musk is a polarizing figure who makes bold statements, but sometimes he falls short of his goals.",
-      "url": "https://finnhub.io/api/news?id=957604c8b4796df81c644d1700b61c6cee811e1f1b01f14f460e5f2065744742",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T03:35:02+00:00",
-      "change_pct": 4.6,
-      "title_kr": "로보택시가 아닙니다. 에너지가 아닙니다. Elon Musk가 말하는 사업은 Tesla 수익의 80%가 될 것입니다. 아직 단일 유료 고객이 없습니다.",
-      "summary_kr": "Elon Musk는 대담한 발언을 하는 양극화 인물이지만 때로는 목표에 미치지 못하는 경우도 있습니다."
+      "published_at": "2026-12-19T19:21:03+00:00",
+      "title_kr": "마이크론의 중국 매출은 '한 자릿수 범위'에 그쳤다고 CEO가 밝혔습니다. 중국, SK하이닉스 대신 타깃 주문 삭감",
+      "summary_kr": "주요 시사점Micron CEO Sanjay Mehrotra는 2027 회계연도에 중국이 Micron 매출에서 차지하는 비중이 1년 전 두 자릿수에서 감소한 한 자릿수라고 말했습니다. 알리바바와 텐센트가 다른 메모리 공급업체와의 메모리 계약 축소를 추진하고 있는 것으로 알려졌습니다."
     },
     {
       "id": "f_8e100c0c05b9be",
@@ -185,29 +191,199 @@
       "summary_kr": "주요 시사점Micron은 3월 초에 끝난 분기의 총 마진을 최근 분기와 동일한 수준인 약 87%로 안내했습니다. Susquehanna의 Mehdi Hosseini는 Micron의 정규화된 총 마진이 결코 도달하지 못하는 수준인 70% 이상으로 유지된다면 그의 1,750달러 목표가 유지된다고 말했습니다."
     },
     {
-      "id": "f_5d57e4562fdd4b",
+      "id": "f_e73fb8d6be6d70",
       "provider": "finnhub",
-      "ticker": "MSTR",
-      "category": "analyst",
-      "title": "Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
-      "summary": "The bank’s base case assumes spot Bitcoin ETFs see no net inflows in 2027.",
-      "url": "https://finnhub.io/api/news?id=c412c7279a9f11ff4838c0ee818d3e07c985141b2d89f81f4fec998cd7d5d340",
+      "ticker": "AMZN",
+      "category": "general",
+      "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
+      "summary": "Commerce Secretary Howard Lutnick testified on Capitol Hill as New York City approved new delivery regulations targeting Amazon and economic data offered a mixed year-end picture.",
+      "url": "https://finnhub.io/api/news?id=b14b986c933e4ff011f48ee64fd4ad10382dead1b935ccfd70f7fb65beca4902",
       "source": "Yahoo",
-      "published_at": "2026-12-19T03:52:14+00:00",
-      "change_pct": 0.6,
-      "title_kr": "Citi는 AI Quantum이 비트코인의 2027년 전망을 위협함에 따라 전략 가격 목표를 절반 이상 삭감했습니다.",
-      "summary_kr": "은행의 기본 사례에서는 현물 비트코인 ​​ETF가 2027년에 순유입이 없을 것으로 가정합니다."
+      "published_at": "2026-12-19T21:35:30+00:00",
+      "change_pct": 1.91,
+      "title_kr": "주간 검토: Lutnick이 증언하고 NYC가 Amazon 및 새로운 경제 데이터를 인수합니다.",
+      "summary_kr": "하워드 루트닉 상무장관은 뉴욕시가 아마존을 겨냥한 새로운 배송 규정을 승인하고 경제 데이터가 엇갈린 연말 전망을 제시하자 국회의사당에서 증언했습니다."
+    },
+    {
+      "id": "f_ad54e2103a2a54",
+      "provider": "finnhub",
+      "ticker": "NVDA",
+      "category": "general",
+      "title": "“The big drawdown is coming” — Gareth Soloway on what to do now",
+      "summary": "How should retail investors position their portfolios before a projected 5-year bear market takes hold in 2027? Gareth Soloway of Verified Investing breaks down why Wall Street could still deliver a “rip your face off” Santa Claus rally first—and the exact S&P 500 levels every investor needs to watch, from a short-term bounce toward 7,500 to a potential drop to 5,600 or lower. He also explains why he is trading JPMorgan, Bank of America, and Oracle for a quick pop before rotating to cash, plus the three recession-resistant buys on his long-term survival list: Nvidia under $120, Fiserv, and gold miners.",
+      "url": "https://finnhub.io/api/news?id=0c14f20c6233029dab77e54ab2f0ebd4271438bae675d7d055c05d3c94fded68",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T21:33:21+00:00",
+      "change_pct": 2.5,
+      "title_kr": "“큰 하락세가 다가오고 있습니다” — Gareth Soloway, 지금 해야 할 일",
+      "summary_kr": "2027년 5년간 약세장이 시작되기 전에 개인 투자자들은 포트폴리오를 어떻게 포지셔닝해야 합니까? Verified Investing의 Gareth Soloway는 월스트리트가 여전히 산타클로스 랠리를 먼저 선보일 수 있는 이유와 정확한 S&P를 분석합니다."
+    },
+    {
+      "id": "f_fe6bd9d9b5db38",
+      "provider": "finnhub",
+      "ticker": "NVDA",
+      "category": "general",
+      "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
+      "summary": "The iconic chipmaker is going through a difficult stretch.",
+      "url": "https://finnhub.io/api/news?id=5d709901d33f391ce1c2d981bd793afb4bab5f34337f8cdd71a371df8a91fa23",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T21:12:01+00:00",
+      "change_pct": 2.5,
+      "title_kr": "2027년 말까지 Nvidia의 주가는 어떻게 될까요?",
+      "summary_kr": "상징적인 칩 제조사는 어려운 시기를 겪고 있습니다."
+    },
+    {
+      "id": "f_d649f83da0607a",
+      "provider": "finnhub",
+      "ticker": "NVDA",
+      "category": "general",
+      "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+      "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate. The...",
+      "url": "https://finnhub.io/api/news?id=1ff8ffcd61937897d914008358725a85464c76a6d05489ba4428d98695486e77",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T21:08:12+00:00",
+      "change_pct": 2.5,
+      "title_kr": "Qualcomm Stock은 AI 인프라 분야에서 미국 칩 승자를 찾는 데 앞장서고 있습니다.",
+      "summary_kr": "시장은 갑자기 미국 정부가 재무부의 외환안정기금을 특정 주식에 대한 보호막으로 사용하여 엔비디아와 같은 거대 기업의 주주 명부에 조용히 앉아 있다는 생각과 씨름하고 있습니다. 그 가능성은 실종에 대한 두려움을 불러일으킬 수 있습니다"
+    },
+    {
+      "id": "f_eef1589f430193",
+      "provider": "finnhub",
+      "ticker": "META",
+      "category": "general",
+      "title": "Tech Billionaire Marc Andreessen’s Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One Stock",
+      "summary": "A venture giant's latest filing looks like the boldest bet in finance, but the story behind it is far more ordinary. Before you copy that kind of concentration, see what it really says about risk, and where smaller investors can find space exposure.",
+      "url": "https://finnhub.io/api/news?id=b7d1ff8d746aaed1fd147242cd9231ab2e05afb4b166b953a587c64ae63ecefe",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T21:03:50+00:00",
+      "change_pct": 1.23,
+      "title_kr": "기술 억만장자 Marc Andreessen의 회사는 단 하나의 주식으로 198억 9천만 달러 규모의 주식 포트폴리오 중 92%를 보유하고 있습니다.",
+      "summary_kr": "거대 벤처기업의 최근 서류는 금융 분야에서 가장 대담한 도박처럼 보이지만 그 뒤에 숨은 이야기는 훨씬 더 평범합니다. 그러한 종류의 집중을 복사하기 전에 위험에 대해 실제로 무엇을 말하는지, 소규모 투자자가 공간 노출을 찾을 수 있는 곳을 확인하십시오."
+    },
+    {
+      "id": "f_69fe584d462279",
+      "provider": "finnhub",
+      "ticker": "NVDA",
+      "category": "general",
+      "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+      "summary": "Even most avid Tesla bulls probably aren’t this optimistic.",
+      "url": "https://finnhub.io/api/news?id=4e93ab438a4f7fd30c2f8a918bfb2f00f0f8093ffaa9db4844dac867bdfefe7e",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T20:50:02+00:00",
+      "change_pct": 2.5,
+      "title_kr": "Cathie Wood의 Ark Invest는 Tesla 주가가 2031년까지 1,031% 급등할 것으로 예측합니다. 매수 시점?",
+      "summary_kr": "가장 열렬한 Tesla 황소조차도 아마도 이렇게 낙관적이지 않을 것입니다."
+    },
+    {
+      "id": "f_9ab3432f5b87d2",
+      "provider": "finnhub",
+      "ticker": "NVDA",
+      "category": "general",
+      "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
+      "summary": "The $22.6 billion price tag isn't the cost investors should be watching.",
+      "url": "https://finnhub.io/api/news?id=913c7ebf3da3e9c7db873b284aaa9821df05017d314d5f3b262aad338e5e27fd",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T20:33:02+00:00",
+      "change_pct": 2.5,
+      "title_kr": "새로운 칩 공장을 위해 텍사스를 선택한 후 대만 반도체 주식을 매수할 수 있나요?",
+      "summary_kr": "226억 달러라는 가격표는 투자자들이 주목해야 할 비용이 아닙니다."
+    },
+    {
+      "id": "f_8372262f5927df",
+      "provider": "finnhub",
+      "ticker": "AMZN",
+      "category": "general",
+      "title": "Toys \"R\" Us Is Back From The Dead... or is it?",
+      "summary": "Toys \"R\" Us announced it's opening 120 new stores. But is the old Toys \"R\" Us actually back?",
+      "url": "https://finnhub.io/api/news?id=79be50b4bff285005a9e46c0150252c28df8b8158aef3c59760ddf2900e5f035",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T20:33:00+00:00",
+      "change_pct": 1.91,
+      "title_kr": "Toys \"R\" Us가 죽음에서 돌아왔습니다... 아니면 그럴까요?",
+      "summary_kr": "Toys \"R\" Us는 120개의 신규 매장을 오픈한다고 발표했습니다. 하지만 예전 Toys \"R\" Us가 실제로 다시 돌아왔나요?"
+    },
+    {
+      "id": "f_edd5f41971c533",
+      "provider": "finnhub",
+      "ticker": "AAPL",
+      "category": "general",
+      "title": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
+      "summary": "Apple doesn't need to spend on AI data centers -- as its peers do -- to win with the technology.",
+      "url": "https://finnhub.io/api/news?id=632d8adc81834136bd47c320c7939fa0c6f6eaf7382c4a15e91d303e633185bd",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T20:20:02+00:00",
+      "title_kr": "Apple은 Magnificent Seven과 Michael Hartnett의 \"Cloud 9\"에 속합니다. 어느 것이 정말인가요?",
+      "summary_kr": "Apple은 기술로 승리하기 위해 동료 기업처럼 AI 데이터 센터에 비용을 지출할 필요가 없습니다."
+    },
+    {
+      "id": "f_30a489f2b2dde6",
+      "provider": "finnhub",
+      "ticker": "MSFT",
+      "category": "general",
+      "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
+      "summary": "Satya Nadella sold 838,584 Microsoft shares for $285 million in November 2021, less than six weeks before Washington's 7% capital gains tax began. Five years later, a 66-year-old retiree with 2,500 shares can sell half across two tax years and owe the state $0.",
+      "url": "https://finnhub.io/api/news?id=105cc255be00d42198dd282d61945c9649027cde943bda8245762e709c62520f",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T20:17:00+00:00",
+      "change_pct": 2.95,
+      "title_kr": "Satya Nadella는 워싱턴의 7% 양도소득세가 부과되기 몇 주 전인 2021년에 자신의 Microsoft 주식 절반을 2억 8,500만 달러에 매각했습니다. 2,500주를 보유한 66세 노인은 절반을 팔고 주정부에 0달러의 빚을 지게 될 수 있습니다",
+      "summary_kr": "Satya Nadella는 워싱턴의 7% 자본 이득세가 시작되기 6주도 채 되지 않은 2021년 11월에 Microsoft 주식 838,584주를 2억 8,500만 달러에 매각했습니다. 5년 후, 2,500주를 보유한 66세 퇴직자는 2과세연도에 걸쳐 절반을 팔고 주정부에 0달러의 빚을 지게 됩니다."
+    },
+    {
+      "id": "f_7e0423a5a3737d",
+      "provider": "finnhub",
+      "ticker": "TSLA",
+      "category": "general",
+      "title": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+      "summary": "Uber is printing billions in free cash flow, yet Jim Cramer won't call a bottom. One analyst forecast shows where the ride-hailing giant could lose customers by 2028, and it puts a famous billionaire bull on the spot.",
+      "url": "https://finnhub.io/api/news?id=0a5f63edf1eefaf58993107b3234b638c3c46cdeca3263df437d9719e3bec8e3",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T20:07:25+00:00",
+      "change_pct": 4.6,
+      "title_kr": "Bill Ackman은 3천만 개의 Uber 주식을 소유하고 있습니다. Jim Cramer는 Waymo와 Tesla Robotaxis가 폐쇄됨에 따라 주식을 피한다고 말했습니다.",
+      "summary_kr": "Uber는 무료 현금 흐름으로 수십억 달러를 인쇄하고 있지만 Jim Cramer는 바닥을 내리지 않을 것입니다. 한 분석가 예측에 따르면 거대 차량호출업체가 2028년까지 고객을 잃을 수 있는 곳이 어디인지 보여주며 유명한 억만장자 강세장이 그 자리에 놓이게 됩니다."
+    },
+    {
+      "id": "f_52e91da6fac5c2",
+      "provider": "finnhub",
+      "ticker": "AMZN",
+      "category": "general",
+      "title": "Amazon.com (AMZN) Joined The White House Super Intelligence Accord",
+      "summary": "Amazon.com (NasdaqGS:AMZN) signed the White House Super Intelligence Accord on 19 December 2026 alongside other major AI developers. The accord sets government backed oversight for Amazon's advanced AI models, including commitments on safety evaluations and incident reporting. Amazon agreed to partner with drone delivery startup Zipline, planning to start joint US delivery operations in 2027. The Zipline deal marks the first time Amazon will supplement its Prime Air drones with an external...",
+      "url": "https://finnhub.io/api/news?id=76b8699264457e46744997cb73b3979476f0e6201f705e7e6ebb9ad741eea591",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T20:06:31+00:00",
+      "change_pct": 1.91,
+      "title_kr": "Amazon.com(AMZN)이 백악관 슈퍼 인텔리전스 협정에 합류했습니다.",
+      "summary_kr": "Amazon.com(NasdaqGS:AMZN)은 2026년 12월 19일 다른 주요 AI 개발자들과 함께 백악관 슈퍼 인텔리전스 협약(White House Super Intelligence Accord)에 서명했습니다. 이 협정은 안전성 평가에 대한 약속을 포함하여 Amazon의 고급 AI 모델에 대한 정부 지원 감독을 설정합니다."
     },
     {
       "id": "f_f2cab7e9d40d86",
       "provider": "finnhub",
-      "ticker": "NBIS",
+      "ticker": "NVDA",
       "category": "general",
       "title": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
       "summary": "Key TakeawaysCoreWeave stock rose 36% in a week, with Nebius and IREN rising too, as fears that lenders would stop funding AI cloud providers eased. A report that Anthropic is seeking $17 billion of debt to buy Nvidia chips shows lenders still fund GPUs, though a lab that owns its chips doesn’t need to rent CoreWeave’s.",
       "url": "https://finnhub.io/api/news?id=24894f5fe1a31651f811b22448d9e312239c71801dadf6d9e375eeba08478b3f",
       "source": "Yahoo",
-      "published_at": "2026-12-19T19:36:44+00:00"
+      "published_at": "2026-12-19T19:36:44+00:00",
+      "change_pct": 2.5,
+      "title_kr": "CoreWeave는 AI 자금 지원 완화로 인해 일주일 만에 36% 급등했습니다. 이익을 얻겠습니까, 아니면 더 많이 사겠습니까?",
+      "summary_kr": "핵심 사항CoreWeave 주식은 대출 기관이 AI 클라우드 제공업체에 대한 자금 지원을 중단할 것이라는 우려가 완화되면서 Nebius와 IREN도 상승하면서 일주일 만에 36% 상승했습니다. Anthropic이 Nvidia 칩을 구매하기 위해 170억 달러의 부채를 찾고 있다는 보고서에 따르면 대출 기관은 여전히 ​​GPU에 자금을 지원하고 있습니다."
+    },
+    {
+      "id": "f_f38d66e2651dd8",
+      "provider": "finnhub",
+      "ticker": "NVDA",
+      "category": "general",
+      "title": "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
+      "summary": "Quick Read Sen. John Kennedy says China has gained access to millions of advanced Nvidia chips despite U.S. export restrictions, raising fresh questions about Washington’s ability to control sensitive AI technology. The warning comes as lawmakers scrutinize the Commerce Department’s...",
+      "url": "https://finnhub.io/api/news?id=ada07ba89873f081b37e7ac530fbbc4d1f090c482999ba611669ff3f7ca4ffbc",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T19:30:05+00:00",
+      "change_pct": 2.5,
+      "title_kr": "'4번의 심장마비만큼 심각한': 존 케네디는 NVDA의 다음 움직임에 암호화폐 도박꾼들이 베팅하면서 미국이 중국에 도달하는 Nvidia 칩에 대한 통제력을 잃었다고 경고했습니다.",
+      "summary_kr": "존 케네디 상원의원(공화당-LA)은 목요일 중국의 \"고급\" Nvidia Corp.(NASDAQ:NVDA) 칩에 대한 접근권이 이미 워싱턴의 통제를 훨씬 넘어섰다고 밝혔으며 암호화폐 투자자들은 주식 변동에 베팅하고 있습니다. 케네디, 대담한 주장 케네디는 폭스뉴스에 이렇게 말했습니다."
     },
     {
       "id": "f_3584e5f894ea55",
@@ -219,7 +395,9 @@
       "url": "https://finnhub.io/api/news?id=1c2f183789a563e841432b3e7b8b9ac3e54df8de5d5e11686c4b5cef637818f3",
       "source": "Yahoo",
       "published_at": "2026-12-19T19:22:01+00:00",
-      "change_pct": 1.91
+      "change_pct": 1.91,
+      "title_kr": "20년 전에 아마존 주식에 10,000달러를 투자했다면 현재 얼마를 갖게 될지 알려드립니다.",
+      "summary_kr": "Amazon은 지난 20년 동안 가장 중요한 기술 회사 중 하나였으며 투자자들도 이에 동참했습니다."
     },
     {
       "id": "f_727aebc0839665",
@@ -231,7 +409,23 @@
       "url": "https://finnhub.io/api/news?id=364a2b296e16a1c5c9ac4ae3f2cf42149dd78a9c42103578f6f5b2dd9cd789c4",
       "source": "Yahoo",
       "published_at": "2026-12-19T19:21:15+00:00",
-      "change_pct": 4.6
+      "change_pct": 4.6,
+      "title_kr": "머스크: AI4가 탑재된 중고 모델 S 또는 X는 \"궁극적으로 원래 가격을 초과할 것\"입니다. Tesla의 감소하는 배송에는 그것이 필요합니다",
+      "summary_kr": "주요 테이크아웃Elon Musk는 12월 18일에 중고 Tesla 가격이 빠르게 상승하고 있으며 AI4가 탑재된 Model S 또는 X가 결국 새 제품 가격보다 더 높은 가격에 판매될 것이라고 추측했습니다."
+    },
+    {
+      "id": "f_38c1ff6a3dcaca",
+      "provider": "finnhub",
+      "ticker": "MSFT",
+      "category": "general",
+      "title": "Banks Face “a Massive Capex Cycle” for a Post-Quantum World, per Josh Brown. That’s Bad News for JPMorgan",
+      "summary": "Key TakeawaysMicrosoft moved its post-quantum encryption target up to the end of 2027, and JPMorgan CEO Jamie Dimon has reportedly set a July 2027 target for parts of his bank. Banks have to pay for this security work before it brings in any revenue, which is bad news for JPMorgan’s 20% returns.",
+      "url": "https://finnhub.io/api/news?id=abcc5ec898c724d228855612f41b435fd9dcc94b753f1ffdfb799cf39f18d1e4",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T19:21:09+00:00",
+      "change_pct": 2.95,
+      "title_kr": "Josh Brown에 따르면 은행은 포스트 퀀텀 세계를 위한 \"대규모 자본 지출 주기\"에 직면해 있습니다. JPMorgan에게는 나쁜 소식입니다.",
+      "summary_kr": "주요 내용Microsoft는 포스트퀀텀 암호화 목표를 2027년 말까지로 옮겼으며, JPMorgan CEO Jamie Dimon은 자신의 은행 일부에 대해 2027년 7월 목표를 설정한 것으로 알려졌습니다. 은행은 수익을 창출하기 전에 이러한 보안 작업에 대한 비용을 지불해야 합니다."
     },
     {
       "id": "f_9340d58ca0f2e3",
@@ -243,7 +437,9 @@
       "url": "https://finnhub.io/api/news?id=3fae466454f39ed56c51b1b257bbc3ec7ad1810eeb593b4b319f3547a0a7be22",
       "source": "Yahoo",
       "published_at": "2026-12-19T19:21:06+00:00",
-      "change_pct": 2.95
+      "change_pct": 2.95,
+      "title_kr": "Gary Marcus에 따르면 OpenAI에서 \"Sam이 교체될 수도 있다\"는 소문이 있습니다. Microsoft 보유자는 대비해야 합니다",
+      "summary_kr": "Key TakeawaysAI 과학자 Gary Marcus는 RiskReversal Pod에서 OpenAI CEO Sam Altman이 교체될 수 있고 IPO가 진행되지 않을 수 있다는 소문을 듣고 있다고 말했습니다. Microsoft의 수익은 OpenAI에 거의 의존하지 않습니다. OpenAI는 3달러에 2억 7백만 달러만 추가했습니다."
     },
     {
       "id": "f_6498d761941c56",
@@ -255,7 +451,9 @@
       "url": "https://finnhub.io/api/news?id=a3c3f793faf6f493d0863f713cea762afcec023f09561b5db62035ddc86ea08e",
       "source": "Yahoo",
       "published_at": "2026-12-19T19:17:06+00:00",
-      "change_pct": 4.6
+      "change_pct": 4.6,
+      "title_kr": "자율주행 시대, 모든 길은 오스틴으로 통한다",
+      "summary_kr": "무인 자동차가 오스틴 거리에서 친숙한 광경이 되기 거의 20년 전, 텍사스 대학의 컴퓨터 과학자 Peter Stone은 학생들이 프로그래밍한 자율 주행 Isuzu를 타고 시내를 돌아다니고 있었습니다."
     },
     {
       "id": "f_f94579a4ae8642",
@@ -267,7 +465,9 @@
       "url": "https://finnhub.io/api/news?id=f6e5e3e6d8368ed2fc2109ba2612066c499b55562f08fc26624f12d877f66c23",
       "source": "Yahoo",
       "published_at": "2026-12-19T19:07:11+00:00",
-      "change_pct": 2.95
+      "change_pct": 2.95,
+      "title_kr": "Atea (OB:ATEA) 보유자가 일찍 본 것",
+      "summary_kr": "Atea의 최근 헤드라인에서는 두 자리 수의 이익 성장과 Microsoft의 수상에 대해 이야기하고 있지만 더 놀라운 이야기는 주식을 소유함으로써 실제로 어떤 결과를 얻었는지에 관한 것입니다. Atea 주주의 경우, 배당금을 포함하여 연초 대비 수익률은 26.5%였습니다."
     },
     {
       "id": "f_45c971ae65bad4",
@@ -278,7 +478,9 @@
       "summary": "Key TakeawaysIntuitive Machines stock is down 33% in 2026 and 77% from its May high, even after a record $269 million third quarter and a $1. 9 billion backlog.",
       "url": "https://finnhub.io/api/news?id=236a6740c133b83cfe21c64aca89c0bed9b770da2ef3cf3c3af78bb8bceb6378",
       "source": "Yahoo",
-      "published_at": "2026-12-19T19:07:10+00:00"
+      "published_at": "2026-12-19T19:07:10+00:00",
+      "title_kr": "Intuitive Machines는 2026년에 33% 하락합니다: 데드 머니(Dead Money)입니까, 아니면 반등이 예상됩니까?",
+      "summary_kr": "핵심 요약Intuitive Machines 주식은 3분기에 2억 6900만 달러라는 기록적인 수익과 1달러의 수익을 낸 후에도 2026년에 33%, 5월 최고치보다 77% 하락했습니다. 90억 잔고."
     },
     {
       "id": "f_5f94a5692e0657",
@@ -290,7 +492,23 @@
       "url": "https://finnhub.io/api/news?id=df028b0cd58baa374bc2a33b0800315878f6f45ccc2809f6ddc075d84a97a411",
       "source": "Yahoo",
       "published_at": "2026-12-19T19:06:36+00:00",
-      "change_pct": 2.5
+      "change_pct": 2.5,
+      "title_kr": "BlackRock (BLK)에는 투자자가 무시할 수 없는 새로운 AI 대출 위험이 있습니다.",
+      "summary_kr": "BlackRock(NYSE:BLK)은 CoreWeave의 재무 건전성에 대한 우려로 인해 AI 인프라 대출 기관 노출이 집중되면서 새로운 조사에 직면했습니다. Nvidia의 주요 고객이자 AI 데이터 센터 운영자인 CoreWeave는 잠재적인 로아 위험에 처해 있는 것으로 보고되었습니다."
+    },
+    {
+      "id": "f_cbe7a8604f2e98",
+      "provider": "finnhub",
+      "ticker": "NVDA",
+      "category": "general",
+      "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
+      "summary": "Quick Read Cathie Wood’s ARK Invest continued trimming Nvidia, selling another $1.4 million in shares Wednesday after unloading roughly $42.2 million the previous session. ARK also reduced positions in Meta, Palantir and Amazon, raising questions about how the high-profile fund...",
+      "url": "https://finnhub.io/api/news?id=eb448f209402a692745ad6e14f43a7308fd16ae2b7a08bc4f6254f0d3a8f70fe",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T19:00:07+00:00",
+      "change_pct": 2.5,
+      "title_kr": "Cathie Wood는 Nvidia를 계속 판매하고 Ark는 Meta, Palantir, Amazon 지분도 삭감합니다.",
+      "summary_kr": "Quick Read Cathie Wood의 ARK Invest는 이전 세션에서 약 4,220만 달러를 언로드한 후 수요일에 추가로 140만 달러의 주식을 매도하면서 Nvidia를 계속해서 다듬었습니다. ARK는 또한 Meta, Palantir 및 Amazon에서도 순위를 줄였으며, 이는 어떻게 진행되는지에 대한 의문을 제기합니다."
     },
     {
       "id": "f_5b8632bda5de3c",
@@ -301,7 +519,9 @@
       "summary": "Key TakeawaysSandisk stock fell 4. 4% after Micron’s CEO said export controls, data center rules and weak consumer demand were hitting near-term NAND demand harder than DRAM.",
       "url": "https://finnhub.io/api/news?id=ccac2c195f7575c9929cabab8c2e1f2eac9d51db795f387ccb97da3cdc9a9336",
       "source": "Yahoo",
-      "published_at": "2026-12-19T18:50:37+00:00"
+      "published_at": "2026-12-19T18:50:37+00:00",
+      "title_kr": "Micron의 CEO는 NAND 수요가 2028년까지 \"가용 공급량을 초과\"한다고 말했습니다. Sandisk의 단기 히트는 일시적인 것으로 보입니다.",
+      "summary_kr": "주요 사항Sandisk 주가는 Micron의 CEO가 수출 통제, 데이터 센터 규칙 및 약한 소비자 수요가 DRAM보다 단기 NAND 수요에 더 큰 타격을 준다고 말한 후 4.4% 하락했습니다."
     },
     {
       "id": "f_99e84e056b03a6",
@@ -313,7 +533,9 @@
       "url": "https://finnhub.io/api/news?id=b0bd97682ba894bcd09d70e7227565a5fbe92e85a4aca414a959cc18731701b7",
       "source": "Yahoo",
       "published_at": "2026-12-19T18:40:01+00:00",
-      "change_pct": 2.5
+      "change_pct": 2.5,
+      "title_kr": "S&P 500과 다우 지수가 깜짝 휴일 조정을 보였습니다. 지금과 같은 시대를 위해 만들어진 3가지 블루칩 주식은 다음과 같습니다.",
+      "summary_kr": "주요 지수는 10% 이상 하락했지만 이들 세 가지 소비자 블루칩은 시장의 나머지 부분이 그렇지 않은 경우에도 오랫동안 버티는 기록을 가지고 있습니다."
     },
     {
       "id": "f_9da37a3af8a26d",
@@ -325,7 +547,9 @@
       "url": "https://finnhub.io/api/news?id=35ab06808ebc3c4e900a38eaf1a14da66298136c2c7c0f240b75f5752416fbc0",
       "source": "Yahoo",
       "published_at": "2026-12-19T18:25:02+00:00",
-      "change_pct": 2.5
+      "change_pct": 2.5,
+      "title_kr": "예측: 지금은 하락장에서 Nvidia 주식을 매수할 때입니다",
+      "summary_kr": "쇠가 뜨거울 때 두드려야 할 때입니다."
     },
     {
       "id": "f_b4583416f8e122",
@@ -336,7 +560,9 @@
       "summary": "Key TakeawaysMicron reported record fiscal first-quarter revenue of $63. 61 billion and guided to another record, and its stock fell anyway.",
       "url": "https://finnhub.io/api/news?id=c7bd498c803686abed930ea93c576d0de1ffbdc9060c8c20943b595183865434",
       "source": "Yahoo",
-      "published_at": "2026-12-19T18:07:09+00:00"
+      "published_at": "2026-12-19T18:07:09+00:00",
+      "title_kr": "Goldman의 Ben Snider에 따르면 시장에서는 메모리 이익이 오늘날과 \"같지 않을 것\"이라고 말합니다. 마이크론의 2028년 계약에 동의하지 않음",
+      "summary_kr": "주요 시사점Micron은 기록적인 회계연도 1분기 매출 63달러를 보고했습니다. 610억 달러로 또 다른 기록을 세웠고 어쨌든 주가는 떨어졌다."
     },
     {
       "id": "f_3729de132e7cc8",
@@ -362,7 +588,9 @@
       "url": "https://finnhub.io/api/news?id=4cd777dc3bab0ea50914e37d335dd709f5d89acb3bbd5a226b4f80dcf685e057",
       "source": "Yahoo",
       "published_at": "2026-12-19T17:51:19+00:00",
-      "change_pct": 2.95
+      "change_pct": 2.95,
+      "title_kr": "Chevron은 2026년에 28.7% 상승했습니다. 텍사스는 방금 2.67기가와트의 Microsoft 발전소를 정리했습니다.",
+      "summary_kr": "주요 시사점텍사스 규제 당국은 12월 16일에 프로젝트 킬비(Project Kilby)에 대한 항공 허가를 승인했습니다."
     },
     {
       "id": "f_6ab19dc61eec0b",
@@ -373,7 +601,9 @@
       "summary": "Key TakeawaysGalaxy Digital is down 52% over the past year as crypto stocks like Coinbase and AI data-center stocks sold off together, though it jumped 16% on Dec. 17 after ERCOT confirmed 1.",
       "url": "https://finnhub.io/api/news?id=7921a01033ce7c6211938e4cdb97c7486a61368f232830f9d2f2c8ed4e69fe36",
       "source": "Yahoo",
-      "published_at": "2026-12-19T17:51:01+00:00"
+      "published_at": "2026-12-19T17:51:01+00:00",
+      "title_kr": "갤럭시 디지털(Galaxy Digital)은 1년 만에 52% 하락했고, 마이크 노보그라츠(Mike Novogratz)는 “기대”하고 있습니다. 충전할 시간인가요?",
+      "summary_kr": "주요 사항Galaxy Digital은 코인베이스와 AI 데이터 센터 주식과 같은 암호화폐 주식이 함께 매도되면서 지난 1년 동안 52% 하락했지만, ERCOT이 1을 확인한 후 12월 17일에는 16% 상승했습니다."
     },
     {
       "id": "f_541eb2a851c375",
@@ -2164,233 +2394,6 @@
       "summary_kr": "Rapid7의 NVIDIA Rapid7(RPD)과의 AI 보안 협업은 NVIDIA의 오픈 소스 가락 취약점 스캐너를 통해 AI 보안 테스트를 Metasploit Framework에 직접 연결하는 NVIDIA와의 협업을 발표한 후 새로운 관심을 받고 있습니다."
     },
     {
-      "id": "f_079b0f2493945d",
-      "provider": "finnhub",
-      "ticker": "NVDA",
-      "category": "general",
-      "title": "Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips to Beijing: ‘I’m Afraid of America Losing...’",
-      "summary": "Kevin O’Leary warns excessive AI regulation could weaken America&#39;s technological edge as competition with China intensifies.",
-      "url": "https://finnhub.io/api/news?id=1b32c6c63711f49ddd2ce9335f54856b5f46ed0be3b312d9501f76cde83cde2f",
-      "source": "Benzinga",
-      "published_at": "2026-12-19T03:48:41+00:00",
-      "change_pct": 2.5
-    },
-    {
-      "id": "f_45f59868ba7976",
-      "provider": "finnhub",
-      "ticker": "MSTR",
-      "category": "general",
-      "title": "Strategy Is Down 70% From Its May High. Citi Slashed Its Target to $105 but Still Sees 78% Upside",
-      "summary": "Key TakeawaysCiti cut its Strategy price target to $105 from $240 on Dec. 18 and kept its Buy rating, and the new target is 78% above the Dec.",
-      "url": "https://finnhub.io/api/news?id=c50a83e2555de11e7ec50a3d7b535c904940b5800af969d97e560d91a73c7da5",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T03:23:22+00:00",
-      "change_pct": 0.6
-    },
-    {
-      "id": "f_c97578c7ad36aa",
-      "provider": "finnhub",
-      "ticker": "NVDA",
-      "category": "general",
-      "title": "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?",
-      "summary": "A potential setback for NuScale highlights the difference between early-stage companies and more mature operators.",
-      "url": "https://finnhub.io/api/news?id=5051963b734a05c864057eaa3720c21f3c9e54d0e6d22dfc48dac743545cdd60",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T03:20:02+00:00",
-      "change_pct": 2.5,
-      "title_kr": "BWX Technologies vs. Oklo: NuScale의 좌절 이후 어느 핵주를 구매하는 것이 더 나은가요?",
-      "summary_kr": "NuScale의 잠재적인 좌절은 초기 단계의 회사와 보다 성숙한 운영자 간의 차이를 강조합니다."
-    },
-    {
-      "id": "f_cc496b4ca0d084",
-      "provider": "finnhub",
-      "ticker": "TSLA",
-      "category": "general",
-      "title": "Understanding QQQ's Performance Through Market Cycles",
-      "summary": "Since its 1999 inception through September 30, 2026, Invesco QQQ ETF has outpaced both the S&P 500 Index and the Russell 1000 Growth Index.",
-      "url": "https://finnhub.io/api/news?id=898fdff5230a0492d1cb40a423e0e3759267351c6d2707cf568789bea991ab0b",
-      "source": "SeekingAlpha",
-      "published_at": "2026-12-19T03:15:00+00:00",
-      "change_pct": 4.6,
-      "title_kr": "시장 주기를 통한 QQQ 성과 이해",
-      "summary_kr": "1999년 설립 이후 2026년 9월 30일까지 Invesco QQQ ETF는 S&P 500 지수와 Russell 1000 성장 지수를 모두 능가했습니다."
-    },
-    {
-      "id": "f_fea286d65040ef",
-      "provider": "finnhub",
-      "ticker": "MU",
-      "category": "general",
-      "title": "Week In Review: Dec 18, 2026 - AI Roars Back, Oil Spikes, Silver Merges",
-      "summary": "Tech led the comeback as earnings proved AI infrastructure spending is still accelerating, even with higher bars on guidance.",
-      "url": "https://finnhub.io/api/news?id=aef4be48e96447e8d85e547bd9b956774ea2b060cc0f5040984abce518ef0af6",
-      "source": "SeekingAlpha",
-      "published_at": "2026-12-19T03:10:00+00:00",
-      "title_kr": "한 주 검토: 2026년 12월 18일 - AI의 반격, 석유 스파이크, 은 합병",
-      "summary_kr": "지침에 대한 기준이 더 높음에도 불구하고 AI 인프라 지출이 여전히 가속화되고 있다는 수익이 입증되면서 Tech가 복귀를 주도했습니다."
-    },
-    {
-      "id": "f_8080074bf5f356",
-      "provider": "finnhub",
-      "ticker": "AAPL",
-      "category": "general",
-      "title": "1 Major Red Flag for Apple Investors in 2027",
-      "summary": "Apple's stock is priced at a premium to its peers.",
-      "url": "https://finnhub.io/api/news?id=db688968ecf1122268962b584be04e3930a64ea25de4964222281e755a7176fe",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T03:00:02+00:00",
-      "title_kr": "1 2027년 Apple 투자자를 위한 주요 위험 신호",
-      "summary_kr": "Apple의 주식 가격은 경쟁사 대비 프리미엄으로 책정되어 있습니다."
-    },
-    {
-      "id": "f_67fd153485069d",
-      "provider": "finnhub",
-      "ticker": "NVDA",
-      "category": "general",
-      "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-      "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
-      "url": "https://finnhub.io/api/news?id=2bd1c7959f391eaddad06151c0e259db9a76baaeb72103b844b40fdd6bfe6c49",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T02:49:45+00:00",
-      "change_pct": 2.5,
-      "title_kr": "다우존스 선물: 시장은 2025년 4월 이후 최고의 3일을 기록했습니다. 17개 구매 중 CrowdStrike, Tesla, SpaceX",
-      "summary_kr": "시장은 3일간 강력한 상승세를 보였습니다. CrowdStrike, Tesla 및 SpaceX는 매수 영역에서 17개 주식을 주도하고 있습니다."
-    },
-    {
-      "id": "f_c458646ed73914",
-      "provider": "finnhub",
-      "ticker": "NVDA",
-      "category": "general",
-      "title": "Nvidia Board Discloses to Senator It Consulted Trump’s National Security Officials Over Jensen Huang’s Return: Report",
-      "summary": "Trump officials reportedly cleared Jensen Huang&#39;s return to Nvidia, prompting Senate scrutiny over the administration&#39;s role.",
-      "url": "https://finnhub.io/api/news?id=e3cf7311bdb04273fe9076ede46dd8417912852131b115cf915dfdd72780e4eb",
-      "source": "Benzinga",
-      "published_at": "2026-12-19T02:26:00+00:00",
-      "change_pct": 2.5
-    },
-    {
-      "id": "f_906051256d7ff7",
-      "provider": "finnhub",
-      "ticker": "NVDA",
-      "category": "general",
-      "title": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030",
-      "summary": "Nvidia can make investors significantly richer by the end of the decade, driven by impressive catalysts that can supercharge its growth.",
-      "url": "https://finnhub.io/api/news?id=9ff0e115f662841d8787ae2ea4b7272f4769bd079667d7d534af0681654f0e7c",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T02:06:02+00:00",
-      "change_pct": 2.5,
-      "title_kr": "예측: 2030년까지 Nvidia 주식에 대한 1,000달러 투자의 가치는 다음과 같습니다.",
-      "summary_kr": "Nvidia는 성장을 가속화할 수 있는 인상적인 촉매제에 힘입어 10년 말까지 투자자를 훨씬 더 부유하게 만들 수 있습니다."
-    },
-    {
-      "id": "f_00d55d825e2985",
-      "provider": "finnhub",
-      "ticker": "GOOGL",
-      "category": "general",
-      "title": "Alphabet: Misconstrued, Unloved, And On Sale For Christmas",
-      "summary": "The bull case for Alphabet: Google Cloud has a $561 billion backlog, and revenue grew 25% in Q3; Waymo could eye an IPO in 2027.",
-      "url": "https://finnhub.io/api/news?id=fe570ba2b302eb1706a5512a9aa7937d629e6a58a137017f18fc8b3b98226ad3",
-      "source": "SeekingAlpha",
-      "published_at": "2026-12-19T02:01:42+00:00",
-      "change_pct": 0.92,
-      "title_kr": "알파벳: 오해되고 사랑받지 못하며 크리스마스 세일 중",
-      "summary_kr": "Alphabet의 낙관 사례: Google Cloud는 5,610억 달러의 백로그를 보유하고 있으며 3분기 매출은 25% 증가했습니다. Waymo는 2027년에 IPO를 노릴 수도 있습니다."
-    },
-    {
-      "id": "f_64fdbcb330e388",
-      "provider": "finnhub",
-      "ticker": "META",
-      "category": "general",
-      "title": "Court Rejects Meta’s Attempt to Dismiss Consumer Fraud Case",
-      "summary": "SANTA CLARA COUNTY, Calif., December 19, 2026--A Santa Clara County Superior Court judge has denied Meta's attempt to dismiss a lawsuit filed by Santa Clara County Counsel Tony LoPresti on behalf of the People of the State of California. The lawsuit, the first of its kind filed in California state court and the first brought by a local civil prosecutor in the nation, alleges that Meta knowingly facilitates and profits from billions of scam advertisements appearing daily on its Facebook and Insta",
-      "url": "https://finnhub.io/api/news?id=a4a24f9f006c9fbe99b73a42be56a3cc1e5bc6b879c8bf571382ee099e90a200",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T01:41:00+00:00",
-      "change_pct": 1.23,
-      "title_kr": "법원, 소비자 사기 사건 기각 시도를 기각",
-      "summary_kr": "캘리포니아주 산타클라라 카운티, 2026년 12월 19일 - 산타클라라 카운티 고등법원 판사는 캘리포니아주 주민을 대신하여 산타클라라 카운티 변호사 Tony LoPresti가 제기한 소송을 기각하려는 Meta의 시도를 부인했습니다. 소송, 첫 번째"
-    },
-    {
-      "id": "f_dd9eb60a90dfcb",
-      "provider": "finnhub",
-      "ticker": "MU",
-      "category": "general",
-      "title": "SYLD Yields Just 1.9% in Dividends. The Cambria ETF Picks Its 100 Stocks for Buybacks and Debt Paydown Too",
-      "summary": "SYLD yields just 1.9% in dividends, but Cambria picks its 100 stocks by all the cash they return to shareholders. Here's how it stacks up against VTV.",
-      "url": "https://finnhub.io/api/news?id=6a8ae794b183e9ac3a6b47ff997edc7a92a121aa8029800265f284075a6e5d8c",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T01:33:30+00:00",
-      "title_kr": "SYLD의 배당수익률은 1.9%에 불과합니다. Cambria ETF는 자사주 매입 및 부채 상환을 위해 100개 주식을 선택합니다.",
-      "summary_kr": "SYLD의 배당 수익률은 1.9%에 불과하지만 Cambria는 주주들에게 돌려주는 모든 현금으로 100개 주식을 선택합니다. VTV와 비교하면 다음과 같습니다."
-    },
-    {
-      "id": "f_0b309ee36cc39f",
-      "provider": "finnhub",
-      "ticker": "TSLA",
-      "category": "general",
-      "title": "‘Own SpaceX’: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an ‘Amazing Company’ and CEO Elon Musk a ‘Visionary’",
-      "summary": "Quick Read Jim Cramer named SpaceX his top stock to own over the next 10 years, calling the company \"amazing\" and Elon Musk a \"visionary\" despite saying he disagrees with Musk’s politics. Cramer also argued that SpaceX shareholders may have...",
-      "url": "https://finnhub.io/api/news?id=f09dbba3f5b90a69a9115e98a51a4af06e02630d727673d0b77c664e901a8936",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T01:30:06+00:00",
-      "change_pct": 4.6,
-      "title_kr": "'SpaceX 소유': Jim Cramer는 SPCX 주식이 그의 최고의 10년 선택이며 '놀라운 회사'라고 부르며 CEO Elon Musk는 '비전가'라고 말합니다.",
-      "summary_kr": "빠른 읽기 Jim Cramer는 SpaceX를 향후 10년 동안 소유할 최고 주식으로 선정하여 회사를 \"놀라움\"이라고 불렀고 Elon Musk는 Musk의 정치에 동의하지 않는다고 말했음에도 불구하고 \"비전가\"라고 말했습니다. Cramer는 또한 SpaceX 주주들이..."
-    },
-    {
-      "id": "f_ee5e9e6714c606",
-      "provider": "finnhub",
-      "ticker": "GOOGL",
-      "category": "general",
-      "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-      "summary": "Alphabet (NasdaqGS:GOOGL) is facing lawsuits from four U.S. states seeking to pause advanced AI model development pending safety reviews. The complaints target Alphabet and several large AI developers over alleged safety oversights and limited transparency around powerful AI systems. State attorneys general are asking courts to require independent assessments before companies roll out next generation AI products to the public. These new state lawsuits to halt advanced AI work at Alphabet...",
-      "url": "https://finnhub.io/api/news?id=5950bf9c8cb8ca7d0297fe70c8599a761c5efa0a393e275b0fce7c3b1b9705a4",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T01:15:55+00:00",
-      "change_pct": 0.92,
-      "title_kr": "알파벳(GOOGL)이 첨단 AI 개발과 관련하여 4개 주로부터 소송을 당하고 있습니다.",
-      "summary_kr": "Alphabet(NasdaqGS:GOOGL)은 안전성 검토를 기다리는 동안 첨단 AI 모델 개발을 중단하려는 미국 4개 주로부터 소송을 당하고 있습니다. 이 불만 사항은 안전 감독 및 제한된 투명성에 대해 알파벳과 몇몇 대규모 AI 개발자를 대상으로 합니다."
-    },
-    {
-      "id": "f_341f8ee6a9214a",
-      "provider": "finnhub",
-      "ticker": "COIN",
-      "category": "general",
-      "title": "Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
-      "summary": "Wei Dai, partner at 1kx, says Justin Drake’s faster Ethereum migration timeline is specific to the pairing-based BN254 curve used by Tornado Cash, not every asset on Ethereum. From Unchained, the no-hype resource for all things crypto.",
-      "url": "https://finnhub.io/api/news?id=e0f07c964e267aabf02a3e82f04a01c00e984176379dcfe7899537217eaafd19",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T01:15:00+00:00",
-      "title_kr": "더 빠른 이더리움 타임라인이 모든 자산이 아닌 하나의 타원 곡선에 적용되는 이유",
-      "summary_kr": "1kx의 파트너인 Wei Dai는 Justin Drake의 더 빠른 Ethereum 마이그레이션 일정은 Ethereum의 모든 자산이 아니라 Tornado Cash에서 사용하는 페어링 기반 BN254 곡선에만 국한된다고 말합니다. 암호화폐에 관한 모든 것에 대한 과대광고 없는 리소스인 Unchained에서."
-    },
-    {
-      "id": "f_f309875b2b3213",
-      "provider": "finnhub",
-      "ticker": "ASTS",
-      "category": "general",
-      "title": "Gogo (GOGO) Stock Gets Fair Value Trim As Analysts Weigh SpaceX Competition",
-      "summary": "Gogo is back in focus after a major firm cut its price target on the stock to US$5, while some analysts still see room for higher equity value if spectrum assets are fully appreciated. This split view on Gogo reflects a debate between concerns over execution and competition from SpaceX and optimism around spectrum optionality, tower deals, and new connectivity agreements. Ahead, you will see how to track these shifting assumptions so you can follow the evolving narrative around Gogo with more...",
-      "url": "https://finnhub.io/api/news?id=a4a117dfa3cb6d890205d0f18b2f7e261a3f256a585311a529890562f06c21ff",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T01:12:28+00:00",
-      "title_kr": "Gogo (GOGO) 주식은 분석가가 SpaceX 경쟁을 평가함에 따라 공정 가치가 조정됩니다.",
-      "summary_kr": "Gogo는 주요 회사가 주식 목표 가격을 미화 5달러로 낮춘 후 다시 주목을 받고 있는 반면, 일부 분석가는 스펙트럼 자산이 완전히 평가될 경우 주식 가치가 더 높아질 여지가 여전히 있다고 보고 있습니다. Gogo에 대한 이러한 분열된 견해는 실행에 대한 우려와"
-    },
-    {
-      "id": "f_c705c18ca0cd7d",
-      "provider": "finnhub",
-      "ticker": "MSFT",
-      "category": "general",
-      "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
-      "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a “golden age” for cybersecurity.",
-      "url": "https://finnhub.io/api/news?id=f4f67480bac3d5396d7691f31063d94258f54dceabca19ade0e3df919805e596",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T01:02:35+00:00",
-      "change_pct": 2.95,
-      "title_kr": "미국 주식 지수는 AI 거래 반등으로 주말 상승 - ANT, BB, MSFT, NKE 집중",
-      "summary_kr": "BofA가 사이버 보안의 \"황금기\"를 강조한 이후 사이버 보안 주식은 가장 큰 상승세를 보였습니다."
-    },
-    {
       "id": "f_a3f95a2b0a5ce9",
       "provider": "finnhub",
       "ticker": null,
@@ -2399,7 +2402,40 @@
       "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation  Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-19T19:47:32+00:00"
+      "published_at": "2026-12-19T22:28:08+00:00"
+    },
+    {
+      "id": "f_01c10b412a1429",
+      "provider": "finnhub",
+      "ticker": null,
+      "category": "general",
+      "title": "Jordan to execute three men over deadly church attack, state media says - Reuters",
+      "summary": "Jordan to execute three men over deadly church attack, state media says  Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-19T22:07:41+00:00"
+    },
+    {
+      "id": "f_a381c90ccd583a",
+      "provider": "finnhub",
+      "ticker": null,
+      "category": "general",
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent  Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-19T22:01:18+00:00"
+    },
+    {
+      "id": "f_839ea2ff2d36cc",
+      "provider": "finnhub",
+      "ticker": null,
+      "category": "general",
+      "title": "Trump says he wants group probing alleged China interference to work longer - Reuters",
+      "summary": "Trump says he wants group probing alleged China interference to work longer  Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-19T21:13:06+00:00"
     },
     {
       "id": "f_775c112f80c5bd",
@@ -2411,6 +2447,17 @@
       "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
       "source": "CNBC",
       "published_at": "2026-12-19T18:19:58+00:00"
+    },
+    {
+      "id": "f_752eb03b06dfa1",
+      "provider": "finnhub",
+      "ticker": null,
+      "category": "general",
+      "title": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
+      "summary": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel  Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-19T16:38:36+00:00"
     },
     {
       "id": "f_89ff039ecc7213",
@@ -2543,21 +2590,10 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
       "source": "Reuters",
       "published_at": "2026-12-19T08:27:52+00:00"
-    },
-    {
-      "id": "f_b92c8edf943b87",
-      "provider": "finnhub",
-      "ticker": null,
-      "category": "general",
-      "title": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
-      "summary": "FAA imposes ground stop at Los Angeles airport over radar outage  Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-19T02:34:43+00:00"
     }
   ],
-  "fetched_at": "2026-12-19T21:47:45.260683+00:00",
+  "fetched_at": "2026-12-20T00:12:42.203314+00:00",
   "source_count": 4,
-  "translated_at": "2026-12-19T21:47:46.409927+00:00",
+  "translated_at": "2026-12-20T00:12:45.180470+00:00",
   "translation_engine": "google-parallel"
 }
