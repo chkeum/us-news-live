@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-21T03:01:36.061768+00:00",
+  "fetched_at": "2026-12-21T10:14:19.297455+00:00",
   "us_mood_score": 100,
-  "kr_mood_score": 72,
+  "kr_mood_score": 81,
   "us_mood": "bullish",
   "kr_mood": "bullish",
   "predictions": [
@@ -12,10 +12,10 @@
       "kr_name": "LG에너지솔루션",
       "beta": 0.68,
       "predicted_kr_pct": 3.13,
-      "actual_kr_pct": 0.43,
+      "actual_kr_pct": 0.14,
       "reason": "Tesla 4680 셀 공급",
       "us_price": 393.33,
-      "kr_price": 354000.0
+      "kr_price": 353000.0
     },
     {
       "us_ticker": "TSLA",
@@ -24,10 +24,10 @@
       "kr_name": "에코프로비엠",
       "beta": 0.62,
       "predicted_kr_pct": 2.85,
-      "actual_kr_pct": 0.91,
+      "actual_kr_pct": 1.21,
       "reason": "NCA 양극재 공급",
       "us_price": 393.33,
-      "kr_price": 100100.0
+      "kr_price": 100400.0
     },
     {
       "us_ticker": "TSLA",
@@ -96,10 +96,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.72,
       "predicted_kr_pct": 1.8,
-      "actual_kr_pct": 0.33,
+      "actual_kr_pct": 1.96,
       "reason": "HBM3E/HBM4 공급 메인 파트너",
       "us_price": 141.22,
-      "kr_price": 1229000.0
+      "kr_price": 1249000.0
     },
     {
       "us_ticker": "NVDA",
@@ -108,10 +108,10 @@
       "kr_name": "삼성전자",
       "beta": 0.52,
       "predicted_kr_pct": 1.3,
-      "actual_kr_pct": 1.57,
+      "actual_kr_pct": 4.55,
       "reason": "HBM 공급사, AI 반도체 연동",
       "us_price": 141.22,
-      "kr_price": 180900.0
+      "kr_price": 186200.0
     },
     {
       "us_ticker": "MSFT",
@@ -120,10 +120,10 @@
       "kr_name": "NAVER",
       "beta": 0.35,
       "predicted_kr_pct": 1.03,
-      "actual_kr_pct": 4.51,
+      "actual_kr_pct": 4.17,
       "reason": "클라우드·AI 엔터프라이즈",
       "us_price": 452.15,
-      "kr_price": 157700.0
+      "kr_price": 157200.0
     },
     {
       "us_ticker": "MSFT",
@@ -132,10 +132,10 @@
       "kr_name": "카카오",
       "beta": 0.32,
       "predicted_kr_pct": 0.94,
-      "actual_kr_pct": 4.62,
+      "actual_kr_pct": 4.1,
       "reason": "클라우드 Azure 파트너십",
       "us_price": 452.15,
-      "kr_price": 30600.0
+      "kr_price": 30450.0
     },
     {
       "us_ticker": "AMD",
@@ -156,10 +156,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.58,
       "predicted_kr_pct": 0.65,
-      "actual_kr_pct": 0.33,
+      "actual_kr_pct": 1.96,
       "reason": "MI355X용 HBM 공급",
       "us_price": 512.84,
-      "kr_price": 1229000.0
+      "kr_price": 1249000.0
     },
     {
       "us_ticker": "AMZN",
@@ -168,10 +168,10 @@
       "kr_name": "NAVER",
       "beta": 0.3,
       "predicted_kr_pct": 0.57,
-      "actual_kr_pct": 4.51,
+      "actual_kr_pct": 4.17,
       "reason": "커머스·클라우드 동행",
       "us_price": 264.38,
-      "kr_price": 157700.0
+      "kr_price": 157200.0
     },
     {
       "us_ticker": "AMZN",
@@ -180,10 +180,10 @@
       "kr_name": "삼성전자",
       "beta": 0.28,
       "predicted_kr_pct": 0.53,
-      "actual_kr_pct": 1.57,
+      "actual_kr_pct": 4.55,
       "reason": "AWS Trainium3 → HBM 수요",
       "us_price": 264.38,
-      "kr_price": 180900.0
+      "kr_price": 186200.0
     },
     {
       "us_ticker": "MRVL",
@@ -216,10 +216,10 @@
       "kr_name": "NAVER",
       "beta": 0.38,
       "predicted_kr_pct": 0.47,
-      "actual_kr_pct": 4.51,
+      "actual_kr_pct": 4.17,
       "reason": "AI 인프라 투자 확대 테마",
       "us_price": 712.46,
-      "kr_price": 157700.0
+      "kr_price": 157200.0
     },
     {
       "us_ticker": "GOOGL",
@@ -240,10 +240,10 @@
       "kr_name": "NAVER",
       "beta": 0.42,
       "predicted_kr_pct": 0.39,
-      "actual_kr_pct": 4.51,
+      "actual_kr_pct": 4.17,
       "reason": "Gemini 대비 독립 AI 엔진 HyperCLOVA X",
       "us_price": 282.49,
-      "kr_price": 157700.0
+      "kr_price": 157200.0
     }
   ],
   "sector_coupling": [
@@ -265,7 +265,7 @@
         "042700",
         "007660"
       ],
-      "kr_actual_avg_pct": 0.95,
+      "kr_actual_avg_pct": 3.25,
       "beta": 0.65,
       "predicted_kr_avg_pct": 0.53,
       "lag_hours": 8
@@ -284,7 +284,7 @@
         "066970",
         "006400"
       ],
-      "kr_actual_avg_pct": 0.67,
+      "kr_actual_avg_pct": 0.68,
       "beta": 0.58,
       "predicted_kr_avg_pct": 2.67,
       "lag_hours": 8
@@ -303,7 +303,7 @@
         "035420",
         "035720"
       ],
-      "kr_actual_avg_pct": 4.56,
+      "kr_actual_avg_pct": 4.13,
       "beta": 0.38,
       "predicted_kr_avg_pct": 0.67,
       "lag_hours": 8
@@ -330,7 +330,7 @@
     {
       "ticker": "NVDA",
       "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
-      "title_kr": null,
+      "title_kr": "AI 붐 뒤에 숨겨진 160년 된 역설이 깨질 수도 있습니다: 오늘의 차트",
       "source": "Yahoo",
       "published_at": "2026-12-20T14:00:00+00:00",
       "category": "breaking",
@@ -342,7 +342,7 @@
     {
       "ticker": "MU",
       "title": "Micron CEO drops a bombshell after Micron’s huge earnings beat",
-      "title_kr": null,
+      "title_kr": "마이크론 CEO, 마이크론의 막대한 실적 부진에 폭탄 선언",
       "source": "Yahoo",
       "published_at": "2026-12-20T21:40:56+00:00",
       "category": "earnings",
@@ -354,7 +354,7 @@
     {
       "ticker": "COIN",
       "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
-      "title_kr": null,
+      "title_kr": "BitGo가 BlackRock의 비트코인 ​​보관자인 Coinbase를 0.8포인트 앞섰습니다.",
       "source": "Yahoo",
       "published_at": "2026-12-20T18:26:00+00:00",
       "category": "earnings",
@@ -376,15 +376,15 @@
       "label": "Nasdaq"
     },
     "vix": {
-      "price": 17.39,
-      "change_pct": -14.67,
+      "price": 17.75,
+      "change_pct": 2.07,
       "label": "VIX"
     },
     "btc": {
-      "price": 45623.55,
-      "change_pct": -2.13,
+      "price": 45157.59,
+      "change_pct": -2.64,
       "label": "BTC"
     }
   },
-  "summary": "미국 TSLA +4.6% → LG에너지솔루션 개장 상방 압력 예상 (+3.1% 전후). US 무드 100/100, KR 무드 72/100."
+  "summary": "미국 TSLA +4.6% → LG에너지솔루션 개장 상방 압력 예상 (+3.1% 전후). US 무드 100/100, KR 무드 81/100."
 }
