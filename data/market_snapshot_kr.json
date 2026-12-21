@@ -1,95 +1,83 @@
 {
-  "fetched_at": "2026-12-21T01:39:39.099676+00:00",
+  "fetched_at": "2026-12-21T03:01:36.004148+00:00",
   "kospi": {
-    "price": 5168.7,
-    "change_pct": 0.35,
+    "price": 5234.34,
+    "change_pct": 1.63,
     "label": "KOSPI"
   },
   "kosdaq": {
-    "price": 755.9,
-    "change_pct": 1.2,
+    "price": 758.35,
+    "change_pct": 1.53,
     "label": "KOSDAQ"
   },
   "kospi200": {
-    "price": 792.94,
-    "change_pct": 0.26,
+    "price": 803.29,
+    "change_pct": 1.57,
     "label": "KPI200"
   },
   "watchlist": {
     "005930": {
-      "price": 177700.0,
-      "change_pct": -0.22,
+      "price": 180900.0,
+      "change_pct": 1.57,
       "name": "삼성전자",
       "code": "005930"
     },
     "000660": {
-      "price": 1212000.0,
-      "change_pct": -1.06,
+      "price": 1229000.0,
+      "change_pct": 0.33,
       "name": "SK하이닉스",
       "code": "000660"
     },
     "373220": {
-      "price": 353500.0,
-      "change_pct": 0.28,
+      "price": 354000.0,
+      "change_pct": 0.43,
       "name": "LG에너지솔루션",
       "code": "373220"
     },
     "005380": {
-      "price": 295000.0,
-      "change_pct": 8.26,
+      "price": 308000.0,
+      "change_pct": 13.03,
       "name": "현대차",
       "code": "005380"
     },
     "035420": {
-      "price": 157600.0,
-      "change_pct": 4.44,
+      "price": 157700.0,
+      "change_pct": 4.51,
       "name": "NAVER",
       "code": "035420"
     },
     "035720": {
-      "price": 30650.0,
-      "change_pct": 4.79,
+      "price": 30600.0,
+      "change_pct": 4.62,
       "name": "카카오",
       "code": "035720"
     },
     "207940": {
-      "price": 1360000.0,
-      "change_pct": -1.23,
+      "price": 1365000.0,
+      "change_pct": -0.87,
       "name": "삼성바이오로직스",
       "code": "207940"
     },
     "005490": {
-      "price": 276500.0,
-      "change_pct": 0.91,
+      "price": 277500.0,
+      "change_pct": 1.28,
       "name": "포스코홀딩스",
       "code": "005490"
     },
     "051910": {
-      "price": 269000.0,
-      "change_pct": 0.75,
+      "price": 270000.0,
+      "change_pct": 1.12,
       "name": "LG화학",
       "code": "051910"
     },
     "247540": {
-      "price": 99100.0,
-      "change_pct": -0.1,
+      "price": 100100.0,
+      "change_pct": 0.91,
       "name": "에코프로비엠",
       "code": "247540"
     }
   },
   "trending": [
-    {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "mentions": 5,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "012330",
-      "name": "현대모비스",
-      "mentions": 4,
-      "surge_pct": 0
-    },
     {
       "ticker": "005380",
       "name": "현대차",
@@ -97,14 +85,20 @@
       "surge_pct": 0
     },
     {
-      "ticker": "005930",
-      "name": "삼성전자",
-      "mentions": 4,
+      "ticker": "012330",
+      "name": "현대모비스",
+      "mentions": 3,
       "surge_pct": 0
     },
     {
-      "ticker": "035720",
-      "name": "카카오",
+      "ticker": "005930",
+      "name": "삼성전자",
+      "mentions": 3,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
       "mentions": 3,
       "surge_pct": 0
     },
@@ -121,25 +115,31 @@
       "surge_pct": 0
     },
     {
+      "ticker": "446070",
+      "name": "유니드비티플러스",
+      "mentions": 1,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "097520",
+      "name": "엠씨넥스",
+      "mentions": 1,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "124560",
+      "name": "태웅로직스",
+      "mentions": 1,
+      "surge_pct": 0
+    },
+    {
       "ticker": "0227D0",
       "name": "우리투자제1호스팩",
       "mentions": 1,
       "surge_pct": 0
-    },
-    {
-      "ticker": "486990",
-      "name": "노타",
-      "mentions": 1,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "006260",
-      "name": "LS",
-      "mentions": 1,
-      "surge_pct": 0
     }
   ],
-  "mood_score": 61,
-  "mood": "neutral",
-  "mood_summary": "KOSPI +0.35% · KOSDAQ +1.20%"
+  "mood_score": 72,
+  "mood": "bullish",
+  "mood_summary": "KOSPI +1.63% · KOSDAQ +1.53%"
 }
