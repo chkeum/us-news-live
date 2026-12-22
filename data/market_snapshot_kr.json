@@ -1,98 +1,122 @@
 {
-  "fetched_at": "2026-12-22T04:47:56.443584+00:00",
+  "fetched_at": "2026-12-22T12:19:13.585140+00:00",
   "kospi": {
-    "price": 5180.07,
-    "change_pct": -2.08,
+    "price": 5173.41,
+    "change_pct": -2.21,
     "label": "KOSPI"
   },
   "kosdaq": {
-    "price": 744.96,
-    "change_pct": -1.87,
+    "price": 744.27,
+    "change_pct": -1.97,
     "label": "KOSDAQ"
   },
   "kospi200": {
-    "price": 793.32,
-    "change_pct": -2.53,
+    "price": 792.02,
+    "change_pct": -2.69,
     "label": "KPI200"
   },
   "watchlist": {
     "005930": {
-      "price": 179200.0,
-      "change_pct": -3.45,
+      "price": 177600.0,
+      "change_pct": -4.31,
       "name": "삼성전자",
       "code": "005930"
     },
     "000660": {
-      "price": 1182000.0,
-      "change_pct": -5.21,
+      "price": 1170000.0,
+      "change_pct": -6.17,
       "name": "SK하이닉스",
       "code": "000660"
     },
     "373220": {
-      "price": 351500.0,
-      "change_pct": -0.14,
+      "price": 347000.0,
+      "change_pct": -1.42,
       "name": "LG에너지솔루션",
       "code": "373220"
     },
     "005380": {
-      "price": 313000.0,
-      "change_pct": -0.32,
+      "price": 312000.0,
+      "change_pct": -0.64,
       "name": "현대차",
       "code": "005380"
     },
     "035420": {
-      "price": 155800.0,
-      "change_pct": -0.51,
+      "price": 154900.0,
+      "change_pct": -1.09,
       "name": "NAVER",
       "code": "035420"
     },
     "035720": {
-      "price": 30650.0,
-      "change_pct": 0.99,
+      "price": 30350.0,
+      "change_pct": 0.0,
       "name": "카카오",
       "code": "035720"
     },
     "207940": {
-      "price": 1397000.0,
-      "change_pct": 2.34,
+      "price": 1410000.0,
+      "change_pct": 3.3,
       "name": "삼성바이오로직스",
       "code": "207940"
     },
     "005490": {
-      "price": 275000.0,
-      "change_pct": 0.55,
+      "price": 273000.0,
+      "change_pct": -0.18,
       "name": "포스코홀딩스",
       "code": "005490"
     },
     "051910": {
-      "price": 268500.0,
-      "change_pct": 1.13,
+      "price": 263500.0,
+      "change_pct": -0.75,
       "name": "LG화학",
       "code": "051910"
     },
     "247540": {
-      "price": 96900.0,
-      "change_pct": -3.1,
+      "price": 95700.0,
+      "change_pct": -4.3,
       "name": "에코프로비엠",
       "code": "247540"
     }
   },
   "trending": [
     {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "mentions": 7,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "096770",
+      "name": "SK이노베이션",
+      "mentions": 3,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "038880",
+      "name": "아이에이",
+      "mentions": 3,
+      "surge_pct": 0
+    },
+    {
       "ticker": "005380",
-      "name": "현대자동차",
-      "mentions": 5,
+      "name": "현대차",
+      "mentions": 3,
       "surge_pct": 0
     },
     {
       "ticker": "000660",
-      "name": "SK하이닉스",
-      "mentions": 2,
+      "name": "하이닉스",
+      "mentions": 3,
       "surge_pct": 0
     },
     {
       "ticker": "105560",
       "name": "KB금융",
+      "mentions": 3,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "352820",
+      "name": "하이브",
       "mentions": 2,
       "surge_pct": 0
     },
@@ -103,43 +127,19 @@
       "surge_pct": 0
     },
     {
-      "ticker": "005930",
-      "name": "삼성전자",
-      "mentions": 2,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "242040",
-      "name": "나무AX",
+      "ticker": "357430",
+      "name": "마스턴프리미어리츠",
       "mentions": 1,
       "surge_pct": 0
     },
     {
-      "ticker": "0175C0",
-      "name": "유캐스트",
-      "mentions": 1,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "040160",
-      "name": "누리플렉스",
-      "mentions": 1,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "468530",
-      "name": "프로티나",
-      "mentions": 1,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "372800",
-      "name": "아이티아이즈",
+      "ticker": "451800",
+      "name": "한화리츠",
       "mentions": 1,
       "surge_pct": 0
     }
   ],
-  "mood_score": 22,
+  "mood_score": 21,
   "mood": "bearish",
-  "mood_summary": "KOSPI -2.08% · KOSDAQ -1.87%"
+  "mood_summary": "KOSPI -2.21% · KOSDAQ -1.97%"
 }
