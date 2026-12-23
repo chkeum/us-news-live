@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-23T03:58:34.853745+00:00",
-  "us_mood_score": 47,
-  "kr_mood_score": 44,
+  "fetched_at": "2026-12-23T11:07:24.265199+00:00",
+  "us_mood_score": 48,
+  "kr_mood_score": 53,
   "us_mood": "neutral",
   "kr_mood": "neutral",
   "predictions": [
@@ -72,10 +72,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.45,
       "predicted_kr_pct": -3.44,
-      "actual_kr_pct": -0.76,
+      "actual_kr_pct": 0.42,
       "reason": "커스텀 실리콘 테마 연동",
       "us_price": 161.53,
-      "kr_price": 1173000.0
+      "kr_price": 1187000.0
     },
     {
       "us_ticker": "AMD",
@@ -84,10 +84,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.58,
       "predicted_kr_pct": -3.36,
-      "actual_kr_pct": -0.76,
+      "actual_kr_pct": 0.42,
       "reason": "MI355X용 HBM 공급",
       "us_price": 475.64,
-      "kr_price": 1173000.0
+      "kr_price": 1187000.0
     },
     {
       "us_ticker": "NVDA",
@@ -96,10 +96,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.72,
       "predicted_kr_pct": -3.31,
-      "actual_kr_pct": -0.76,
+      "actual_kr_pct": 0.42,
       "reason": "HBM3E/HBM4 공급 메인 파트너",
       "us_price": 134.93,
-      "kr_price": 1173000.0
+      "kr_price": 1187000.0
     },
     {
       "us_ticker": "NVDA",
@@ -108,10 +108,10 @@
       "kr_name": "삼성전자",
       "beta": 0.52,
       "predicted_kr_pct": -2.39,
-      "actual_kr_pct": 0.28,
+      "actual_kr_pct": 1.9,
       "reason": "HBM 공급사, AI 반도체 연동",
       "us_price": 134.93,
-      "kr_price": 179400.0
+      "kr_price": 182300.0
     },
     {
       "us_ticker": "MSTR",
@@ -156,10 +156,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.42,
       "predicted_kr_pct": -1.14,
-      "actual_kr_pct": -0.76,
+      "actual_kr_pct": 0.42,
       "reason": "네트워킹 반도체 HBM 연동",
       "us_price": 388.94,
-      "kr_price": 1173000.0
+      "kr_price": 1187000.0
     },
     {
       "us_ticker": "META",
@@ -168,10 +168,10 @@
       "kr_name": "NAVER",
       "beta": 0.38,
       "predicted_kr_pct": 0.5,
-      "actual_kr_pct": 0.32,
+      "actual_kr_pct": 1.03,
       "reason": "AI 인프라 투자 확대 테마",
       "us_price": 732.04,
-      "kr_price": 156300.0
+      "kr_price": 157400.0
     },
     {
       "us_ticker": "META",
@@ -192,10 +192,10 @@
       "kr_name": "NAVER",
       "beta": 0.3,
       "predicted_kr_pct": 0.36,
-      "actual_kr_pct": 0.32,
+      "actual_kr_pct": 1.03,
       "reason": "커머스·클라우드 동행",
       "us_price": 272.83,
-      "kr_price": 156300.0
+      "kr_price": 157400.0
     },
     {
       "us_ticker": "AMZN",
@@ -204,10 +204,10 @@
       "kr_name": "삼성전자",
       "beta": 0.28,
       "predicted_kr_pct": 0.33,
-      "actual_kr_pct": 0.28,
+      "actual_kr_pct": 1.9,
       "reason": "AWS Trainium3 → HBM 수요",
       "us_price": 272.83,
-      "kr_price": 179400.0
+      "kr_price": 182300.0
     },
     {
       "us_ticker": "TSLA",
@@ -216,10 +216,10 @@
       "kr_name": "LG에너지솔루션",
       "beta": 0.68,
       "predicted_kr_pct": 0.11,
-      "actual_kr_pct": -0.71,
+      "actual_kr_pct": -0.14,
       "reason": "Tesla 4680 셀 공급",
       "us_price": 392.16,
-      "kr_price": 348000.0
+      "kr_price": 350000.0
     },
     {
       "us_ticker": "TSLA",
@@ -228,10 +228,10 @@
       "kr_name": "에코프로비엠",
       "beta": 0.62,
       "predicted_kr_pct": 0.1,
-      "actual_kr_pct": -0.31,
+      "actual_kr_pct": 0.0,
       "reason": "NCA 양극재 공급",
       "us_price": 392.16,
-      "kr_price": 96000.0
+      "kr_price": 96300.0
     },
     {
       "us_ticker": "TSLA",
@@ -265,7 +265,7 @@
         "042700",
         "007660"
       ],
-      "kr_actual_avg_pct": -0.24,
+      "kr_actual_avg_pct": 1.16,
       "beta": 0.65,
       "predicted_kr_avg_pct": -3.37,
       "lag_hours": 8
@@ -284,7 +284,7 @@
         "066970",
         "006400"
       ],
-      "kr_actual_avg_pct": -0.51,
+      "kr_actual_avg_pct": -0.07,
       "beta": 0.58,
       "predicted_kr_avg_pct": 0.09,
       "lag_hours": 8
@@ -303,7 +303,7 @@
         "035420",
         "035720"
       ],
-      "kr_actual_avg_pct": 0.24,
+      "kr_actual_avg_pct": 1.01,
       "beta": 0.38,
       "predicted_kr_avg_pct": 0.23,
       "lag_hours": 8
@@ -328,23 +328,11 @@
   ],
   "overnight_digest": [
     {
-      "ticker": "NVDA",
-      "title": "Stifel Says AI Chip Boom Is Slowing but Not Breaking",
-      "title_kr": "Stifel은 AI 칩 붐이 둔화되고 있지만 깨지지는 않을 것이라고 말합니다.",
-      "source": "Yahoo",
-      "published_at": "2026-12-22T19:00:16+00:00",
-      "category": "breaking",
-      "kr_pairs": [
-        "SK하이닉스",
-        "한미반도체"
-      ]
-    },
-    {
       "ticker": "AVGO",
-      "title": "Five Customers Now Bring In Half of Broadcom's Revenue",
-      "title_kr": "이제 5명의 고객이 Broadcom 수익의 절반을 가져옵니다.",
+      "title": "Three Semis Drive “About 40% of Earnings Growth Next Year,” per Bryn Talkington. Micron, Nvidia and Broadcom Can’t Slip",
+      "title_kr": "Bryn Talkington에 따르면 Three Semis는 \"내년 수익 성장의 약 40%\"를 추진합니다. 마이크론, 엔비디아, 브로드컴은 미끄러질 수 없다",
       "source": "Yahoo",
-      "published_at": "2026-12-22T20:12:38+00:00",
+      "published_at": "2026-12-23T10:10:21+00:00",
       "category": "earnings",
       "kr_pairs": [
         "한미반도체",
@@ -352,15 +340,27 @@
       ]
     },
     {
-      "ticker": "MRVL",
-      "title": "Marvell Forecasts $3.9 Billion in Quarterly Revenue as Stock Falls 8.5%",
-      "title_kr": "Marvell, 주가 8.5% 하락으로 분기 매출 39억 달러 예측",
+      "ticker": "MU",
+      "title": "3 Numbers From Micron's Earnings That Are a Major Warning That the Stock May Have Already Peaked",
+      "title_kr": "주가가 이미 정점에 도달했을 수 있다는 주요 경고가 되는 Micron의 수익에서 나온 3가지 수치",
       "source": "Yahoo",
-      "published_at": "2026-12-22T19:43:26+00:00",
+      "published_at": "2026-12-23T08:31:02+00:00",
       "category": "earnings",
       "kr_pairs": [
         "SK하이닉스",
-        "한미반도체"
+        "삼성전자"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Moderna Stock’s 745% Surge Beats Tesla’s Historic 2020 Rally — Here’s How One Strategist Is Playing MRNA Into 2027",
+      "title_kr": "Moderna Stock의 745% 급등이 Tesla의 역사적인 2020년 랠리를 능가합니다. 한 전략가가 MRNA를 2027년에 활용하는 방법은 다음과 같습니다.",
+      "source": "Yahoo",
+      "published_at": "2026-12-23T03:46:42+00:00",
+      "category": "earnings",
+      "kr_pairs": [
+        "LG에너지솔루션",
+        "에코프로비엠"
       ]
     }
   ],
@@ -376,15 +376,15 @@
       "label": "Nasdaq"
     },
     "vix": {
-      "price": 17.35,
-      "change_pct": 2.06,
+      "price": 17.21,
+      "change_pct": -0.81,
       "label": "VIX"
     },
     "btc": {
-      "price": 47039.99,
-      "change_pct": 2.7,
+      "price": 47230.92,
+      "change_pct": 3.59,
       "label": "BTC"
     }
   },
-  "summary": "미국 MRVL -7.6% → 한미반도체 개장 하방 압력 예상 (-4.7% 전후). US 무드 47/100, KR 무드 44/100."
+  "summary": "미국 MRVL -7.6% → 한미반도체 개장 하방 압력 예상 (-4.7% 전후). US 무드 48/100, KR 무드 53/100."
 }
