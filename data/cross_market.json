@@ -1,249 +1,249 @@
 {
-  "fetched_at": "2026-12-23T11:07:24.265199+00:00",
-  "us_mood_score": 48,
+  "fetched_at": "2026-12-23T17:53:51.243532+00:00",
+  "us_mood_score": 50,
   "kr_mood_score": 53,
   "us_mood": "neutral",
   "kr_mood": "neutral",
   "predictions": [
     {
-      "us_ticker": "MRVL",
-      "us_change_pct": -7.64,
-      "kr_code": "042700",
-      "kr_name": "한미반도체",
-      "beta": 0.62,
-      "predicted_kr_pct": -4.74,
-      "actual_kr_pct": null,
-      "reason": "MPU/TPU 제조 파생 수혜",
-      "us_price": 161.53,
-      "kr_price": null
-    },
-    {
-      "us_ticker": "MRVL",
-      "us_change_pct": -7.64,
-      "kr_code": "007660",
-      "kr_name": "이수페타시스",
-      "beta": 0.58,
-      "predicted_kr_pct": -4.43,
-      "actual_kr_pct": null,
-      "reason": "AI 서버 MLB 수요 확대",
-      "us_price": 161.53,
-      "kr_price": null
-    },
-    {
-      "us_ticker": "AMD",
-      "us_change_pct": -5.8,
-      "kr_code": "042700",
-      "kr_name": "한미반도체",
-      "beta": 0.68,
-      "predicted_kr_pct": -3.94,
-      "actual_kr_pct": null,
-      "reason": "AMD 서버용 HBM 장비",
-      "us_price": 475.64,
-      "kr_price": null
-    },
-    {
       "us_ticker": "NVDA",
-      "us_change_pct": -4.6,
+      "us_change_pct": 2.29,
       "kr_code": "042700",
       "kr_name": "한미반도체",
       "beta": 0.85,
-      "predicted_kr_pct": -3.91,
+      "predicted_kr_pct": 1.95,
       "actual_kr_pct": null,
       "reason": "HBM TC본더 장비 독점 공급",
-      "us_price": 134.93,
+      "us_price": 138.02,
       "kr_price": null
     },
     {
       "us_ticker": "NVDA",
-      "us_change_pct": -4.6,
+      "us_change_pct": 2.29,
       "kr_code": "007660",
       "kr_name": "이수페타시스",
       "beta": 0.78,
-      "predicted_kr_pct": -3.59,
+      "predicted_kr_pct": 1.79,
       "actual_kr_pct": null,
       "reason": "AI GPU용 MLB PCB 공급",
-      "us_price": 134.93,
+      "us_price": 138.02,
+      "kr_price": null
+    },
+    {
+      "us_ticker": "NVDA",
+      "us_change_pct": 2.29,
+      "kr_code": "000660",
+      "kr_name": "SK하이닉스",
+      "beta": 0.72,
+      "predicted_kr_pct": 1.65,
+      "actual_kr_pct": 0.42,
+      "reason": "HBM3E/HBM4 공급 메인 파트너",
+      "us_price": 138.02,
+      "kr_price": 1187000.0
+    },
+    {
+      "us_ticker": "NVDA",
+      "us_change_pct": 2.29,
+      "kr_code": "005930",
+      "kr_name": "삼성전자",
+      "beta": 0.52,
+      "predicted_kr_pct": 1.19,
+      "actual_kr_pct": 1.9,
+      "reason": "HBM 공급사, AI 반도체 연동",
+      "us_price": 138.02,
+      "kr_price": 182300.0
+    },
+    {
+      "us_ticker": "AVGO",
+      "us_change_pct": 1.79,
+      "kr_code": "042700",
+      "kr_name": "한미반도체",
+      "beta": 0.55,
+      "predicted_kr_pct": 0.98,
+      "actual_kr_pct": null,
+      "reason": "커스텀 ASIC 장비 테마",
+      "us_price": 395.91,
+      "kr_price": null
+    },
+    {
+      "us_ticker": "AVGO",
+      "us_change_pct": 1.79,
+      "kr_code": "000660",
+      "kr_name": "SK하이닉스",
+      "beta": 0.42,
+      "predicted_kr_pct": 0.75,
+      "actual_kr_pct": 0.42,
+      "reason": "네트워킹 반도체 HBM 연동",
+      "us_price": 395.91,
+      "kr_price": 1187000.0
+    },
+    {
+      "us_ticker": "MSTR",
+      "us_change_pct": -1.09,
+      "kr_code": "112040",
+      "kr_name": "위메이드",
+      "beta": 0.35,
+      "predicted_kr_pct": -0.38,
+      "actual_kr_pct": null,
+      "reason": "크립토·WEMIX 노출",
+      "us_price": 60.84,
       "kr_price": null
     },
     {
       "us_ticker": "MRVL",
-      "us_change_pct": -7.64,
-      "kr_code": "000660",
-      "kr_name": "SK하이닉스",
-      "beta": 0.45,
-      "predicted_kr_pct": -3.44,
-      "actual_kr_pct": 0.42,
-      "reason": "커스텀 실리콘 테마 연동",
-      "us_price": 161.53,
-      "kr_price": 1187000.0
-    },
-    {
-      "us_ticker": "AMD",
-      "us_change_pct": -5.8,
-      "kr_code": "000660",
-      "kr_name": "SK하이닉스",
-      "beta": 0.58,
-      "predicted_kr_pct": -3.36,
-      "actual_kr_pct": 0.42,
-      "reason": "MI355X용 HBM 공급",
-      "us_price": 475.64,
-      "kr_price": 1187000.0
-    },
-    {
-      "us_ticker": "NVDA",
-      "us_change_pct": -4.6,
-      "kr_code": "000660",
-      "kr_name": "SK하이닉스",
-      "beta": 0.72,
-      "predicted_kr_pct": -3.31,
-      "actual_kr_pct": 0.42,
-      "reason": "HBM3E/HBM4 공급 메인 파트너",
-      "us_price": 134.93,
-      "kr_price": 1187000.0
-    },
-    {
-      "us_ticker": "NVDA",
-      "us_change_pct": -4.6,
-      "kr_code": "005930",
-      "kr_name": "삼성전자",
-      "beta": 0.52,
-      "predicted_kr_pct": -2.39,
-      "actual_kr_pct": 1.9,
-      "reason": "HBM 공급사, AI 반도체 연동",
-      "us_price": 134.93,
-      "kr_price": 182300.0
-    },
-    {
-      "us_ticker": "MSTR",
-      "us_change_pct": 6.09,
-      "kr_code": "112040",
-      "kr_name": "위메이드",
-      "beta": 0.35,
-      "predicted_kr_pct": 2.13,
-      "actual_kr_pct": null,
-      "reason": "크립토·WEMIX 노출",
-      "us_price": 61.51,
-      "kr_price": null
-    },
-    {
-      "us_ticker": "AVGO",
-      "us_change_pct": -2.71,
+      "us_change_pct": -0.53,
       "kr_code": "042700",
       "kr_name": "한미반도체",
-      "beta": 0.55,
-      "predicted_kr_pct": -1.49,
+      "beta": 0.62,
+      "predicted_kr_pct": -0.33,
       "actual_kr_pct": null,
-      "reason": "커스텀 ASIC 장비 테마",
-      "us_price": 388.94,
+      "reason": "MPU/TPU 제조 파생 수혜",
+      "us_price": 160.67,
       "kr_price": null
-    },
-    {
-      "us_ticker": "MSTR",
-      "us_change_pct": 6.09,
-      "kr_code": "293490",
-      "kr_name": "카카오게임즈",
-      "beta": 0.22,
-      "predicted_kr_pct": 1.34,
-      "actual_kr_pct": null,
-      "reason": "BTC 테마 파생 (약한)",
-      "us_price": 61.51,
-      "kr_price": null
-    },
-    {
-      "us_ticker": "AVGO",
-      "us_change_pct": -2.71,
-      "kr_code": "000660",
-      "kr_name": "SK하이닉스",
-      "beta": 0.42,
-      "predicted_kr_pct": -1.14,
-      "actual_kr_pct": 0.42,
-      "reason": "네트워킹 반도체 HBM 연동",
-      "us_price": 388.94,
-      "kr_price": 1187000.0
-    },
-    {
-      "us_ticker": "META",
-      "us_change_pct": 1.32,
-      "kr_code": "035420",
-      "kr_name": "NAVER",
-      "beta": 0.38,
-      "predicted_kr_pct": 0.5,
-      "actual_kr_pct": 1.03,
-      "reason": "AI 인프라 투자 확대 테마",
-      "us_price": 732.04,
-      "kr_price": 157400.0
-    },
-    {
-      "us_ticker": "META",
-      "us_change_pct": 1.32,
-      "kr_code": "352820",
-      "kr_name": "하이브",
-      "beta": 0.28,
-      "predicted_kr_pct": 0.37,
-      "actual_kr_pct": null,
-      "reason": "메타버스·콘텐츠 노출 테마",
-      "us_price": 732.04,
-      "kr_price": null
-    },
-    {
-      "us_ticker": "AMZN",
-      "us_change_pct": 1.19,
-      "kr_code": "035420",
-      "kr_name": "NAVER",
-      "beta": 0.3,
-      "predicted_kr_pct": 0.36,
-      "actual_kr_pct": 1.03,
-      "reason": "커머스·클라우드 동행",
-      "us_price": 272.83,
-      "kr_price": 157400.0
-    },
-    {
-      "us_ticker": "AMZN",
-      "us_change_pct": 1.19,
-      "kr_code": "005930",
-      "kr_name": "삼성전자",
-      "beta": 0.28,
-      "predicted_kr_pct": 0.33,
-      "actual_kr_pct": 1.9,
-      "reason": "AWS Trainium3 → HBM 수요",
-      "us_price": 272.83,
-      "kr_price": 182300.0
     },
     {
       "us_ticker": "TSLA",
-      "us_change_pct": 0.16,
+      "us_change_pct": 0.47,
       "kr_code": "373220",
       "kr_name": "LG에너지솔루션",
       "beta": 0.68,
-      "predicted_kr_pct": 0.11,
+      "predicted_kr_pct": 0.32,
       "actual_kr_pct": -0.14,
       "reason": "Tesla 4680 셀 공급",
-      "us_price": 392.16,
+      "us_price": 393.99,
       "kr_price": 350000.0
     },
     {
+      "us_ticker": "MRVL",
+      "us_change_pct": -0.53,
+      "kr_code": "007660",
+      "kr_name": "이수페타시스",
+      "beta": 0.58,
+      "predicted_kr_pct": -0.31,
+      "actual_kr_pct": null,
+      "reason": "AI 서버 MLB 수요 확대",
+      "us_price": 160.67,
+      "kr_price": null
+    },
+    {
       "us_ticker": "TSLA",
-      "us_change_pct": 0.16,
+      "us_change_pct": 0.47,
       "kr_code": "247540",
       "kr_name": "에코프로비엠",
       "beta": 0.62,
-      "predicted_kr_pct": 0.1,
+      "predicted_kr_pct": 0.29,
       "actual_kr_pct": 0.0,
       "reason": "NCA 양극재 공급",
-      "us_price": 392.16,
+      "us_price": 393.99,
       "kr_price": 96300.0
     },
     {
       "us_ticker": "TSLA",
-      "us_change_pct": 0.16,
+      "us_change_pct": 0.47,
+      "kr_code": "066970",
+      "kr_name": "엘앤에프",
+      "beta": 0.58,
+      "predicted_kr_pct": 0.27,
+      "actual_kr_pct": null,
+      "reason": "Tesla 양극재 직납",
+      "us_price": 393.99,
+      "kr_price": null
+    },
+    {
+      "us_ticker": "TSLA",
+      "us_change_pct": 0.47,
       "kr_code": "003670",
       "kr_name": "포스코퓨처엠",
       "beta": 0.54,
-      "predicted_kr_pct": 0.09,
+      "predicted_kr_pct": 0.25,
       "actual_kr_pct": null,
       "reason": "양극재·음극재 공급망",
-      "us_price": 392.16,
+      "us_price": 393.99,
       "kr_price": null
+    },
+    {
+      "us_ticker": "MRVL",
+      "us_change_pct": -0.53,
+      "kr_code": "000660",
+      "kr_name": "SK하이닉스",
+      "beta": 0.45,
+      "predicted_kr_pct": -0.24,
+      "actual_kr_pct": 0.42,
+      "reason": "커스텀 실리콘 테마 연동",
+      "us_price": 160.67,
+      "kr_price": 1187000.0
+    },
+    {
+      "us_ticker": "MSTR",
+      "us_change_pct": -1.09,
+      "kr_code": "293490",
+      "kr_name": "카카오게임즈",
+      "beta": 0.22,
+      "predicted_kr_pct": -0.24,
+      "actual_kr_pct": null,
+      "reason": "BTC 테마 파생 (약한)",
+      "us_price": 60.84,
+      "kr_price": null
+    },
+    {
+      "us_ticker": "TSLA",
+      "us_change_pct": 0.47,
+      "kr_code": "006400",
+      "kr_name": "삼성SDI",
+      "beta": 0.48,
+      "predicted_kr_pct": 0.23,
+      "actual_kr_pct": null,
+      "reason": "원통형 배터리 경쟁사",
+      "us_price": 393.99,
+      "kr_price": null
+    },
+    {
+      "us_ticker": "GOOGL",
+      "us_change_pct": -0.32,
+      "kr_code": "042700",
+      "kr_name": "한미반도체",
+      "beta": 0.48,
+      "predicted_kr_pct": -0.15,
+      "actual_kr_pct": null,
+      "reason": "TPU 제조 파생",
+      "us_price": 288.99,
+      "kr_price": null
+    },
+    {
+      "us_ticker": "AMD",
+      "us_change_pct": 0.21,
+      "kr_code": "042700",
+      "kr_name": "한미반도체",
+      "beta": 0.68,
+      "predicted_kr_pct": 0.14,
+      "actual_kr_pct": null,
+      "reason": "AMD 서버용 HBM 장비",
+      "us_price": 476.65,
+      "kr_price": null
+    },
+    {
+      "us_ticker": "GOOGL",
+      "us_change_pct": -0.32,
+      "kr_code": "035420",
+      "kr_name": "NAVER",
+      "beta": 0.42,
+      "predicted_kr_pct": -0.13,
+      "actual_kr_pct": 1.03,
+      "reason": "Gemini 대비 독립 AI 엔진 HyperCLOVA X",
+      "us_price": 288.99,
+      "kr_price": 157400.0
+    },
+    {
+      "us_ticker": "AMZN",
+      "us_change_pct": -0.39,
+      "kr_code": "035420",
+      "kr_name": "NAVER",
+      "beta": 0.3,
+      "predicted_kr_pct": -0.12,
+      "actual_kr_pct": 1.03,
+      "reason": "커머스·클라우드 동행",
+      "us_price": 271.76,
+      "kr_price": 157400.0
     }
   ],
   "sector_coupling": [
@@ -257,7 +257,7 @@
         "MU",
         "INTC"
       ],
-      "us_avg_pct": -5.19,
+      "us_avg_pct": 0.94,
       "kr_sector": "반도체",
       "kr_tickers": [
         "005930",
@@ -267,7 +267,7 @@
       ],
       "kr_actual_avg_pct": 1.16,
       "beta": 0.65,
-      "predicted_kr_avg_pct": -3.37,
+      "predicted_kr_avg_pct": 0.61,
       "lag_hours": 8
     },
     {
@@ -275,7 +275,7 @@
       "us_tickers": [
         "TSLA"
       ],
-      "us_avg_pct": 0.16,
+      "us_avg_pct": 0.47,
       "kr_sector": "2차전지",
       "kr_tickers": [
         "373220",
@@ -286,7 +286,7 @@
       ],
       "kr_actual_avg_pct": -0.07,
       "beta": 0.58,
-      "predicted_kr_avg_pct": 0.09,
+      "predicted_kr_avg_pct": 0.27,
       "lag_hours": 8
     },
     {
@@ -297,7 +297,7 @@
         "MSFT",
         "AMZN"
       ],
-      "us_avg_pct": 0.61,
+      "us_avg_pct": -0.22,
       "kr_sector": "플랫폼 / 클라우드",
       "kr_tickers": [
         "035420",
@@ -305,7 +305,7 @@
       ],
       "kr_actual_avg_pct": 1.01,
       "beta": 0.38,
-      "predicted_kr_avg_pct": 0.23,
+      "predicted_kr_avg_pct": -0.08,
       "lag_hours": 8
     },
     {
@@ -314,7 +314,7 @@
         "MSTR",
         "COIN"
       ],
-      "us_avg_pct": 6.09,
+      "us_avg_pct": -1.09,
       "kr_sector": "크립토·게이밍",
       "kr_tickers": [
         "112040",
@@ -322,69 +322,69 @@
       ],
       "kr_actual_avg_pct": null,
       "beta": 0.32,
-      "predicted_kr_avg_pct": 1.95,
+      "predicted_kr_avg_pct": -0.35,
       "lag_hours": 4
     }
   ],
   "overnight_digest": [
     {
-      "ticker": "AVGO",
-      "title": "Three Semis Drive “About 40% of Earnings Growth Next Year,” per Bryn Talkington. Micron, Nvidia and Broadcom Can’t Slip",
-      "title_kr": "Bryn Talkington에 따르면 Three Semis는 \"내년 수익 성장의 약 40%\"를 추진합니다. 마이크론, 엔비디아, 브로드컴은 미끄러질 수 없다",
-      "source": "Yahoo",
-      "published_at": "2026-12-23T10:10:21+00:00",
-      "category": "earnings",
-      "kr_pairs": [
-        "한미반도체",
-        "SK하이닉스"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "title": "3 Numbers From Micron's Earnings That Are a Major Warning That the Stock May Have Already Peaked",
-      "title_kr": "주가가 이미 정점에 도달했을 수 있다는 주요 경고가 되는 Micron의 수익에서 나온 3가지 수치",
-      "source": "Yahoo",
-      "published_at": "2026-12-23T08:31:02+00:00",
-      "category": "earnings",
-      "kr_pairs": [
-        "SK하이닉스",
-        "삼성전자"
-      ]
-    },
-    {
       "ticker": "TSLA",
-      "title": "Moderna Stock’s 745% Surge Beats Tesla’s Historic 2020 Rally — Here’s How One Strategist Is Playing MRNA Into 2027",
-      "title_kr": "Moderna Stock의 745% 급등이 Tesla의 역사적인 2020년 랠리를 능가합니다. 한 전략가가 MRNA를 2027년에 활용하는 방법은 다음과 같습니다.",
+      "title": "Elon Musk Says Tesla Went From Zero to 2 Million Cars a Year. But Is the Stock a Buy at 430 Times Earnings?",
+      "title_kr": "엘론 머스크(Elon Musk)는 테슬라가 제로에서 연간 200만 대의 자동차로 성장했다고 말했습니다. 하지만 주식은 430배의 수익으로 매수인가?",
       "source": "Yahoo",
-      "published_at": "2026-12-23T03:46:42+00:00",
+      "published_at": "2026-12-23T14:47:20+00:00",
       "category": "earnings",
       "kr_pairs": [
         "LG에너지솔루션",
         "에코프로비엠"
       ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Coherent Is Up 34% in a Year, and Its CEO Expects Revenue Growth to “Exceed 60%.” Time to Buy?",
+      "title_kr": "Coherent는 1년 만에 34% 성장했으며, CEO는 매출 성장이 \"60% 초과\"를 예상하고 있습니다. 구매할 시간인가요?",
+      "source": "Yahoo",
+      "published_at": "2026-12-23T13:05:59+00:00",
+      "category": "earnings",
+      "kr_pairs": [
+        "SK하이닉스",
+        "한미반도체"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "title": "Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did. Here’s Why AMD Could Benefit",
+      "title_kr": "분석가는 OpenAI가 의회보다 칩 주식에 더 큰 타격을 입혔다고 말합니다. AMD가 이점을 누릴 수 있는 이유는 다음과 같습니다.",
+      "source": "Yahoo",
+      "published_at": "2026-12-23T14:52:58+00:00",
+      "category": "analyst",
+      "kr_pairs": [
+        "SK하이닉스",
+        "한미반도체"
+      ]
     }
   ],
   "macro": {
     "sp500": {
-      "price": 7318.07,
-      "change_pct": 0.23,
+      "price": 7347.88,
+      "change_pct": -0.02,
       "label": "S&P 500"
     },
     "nasdaq": {
-      "price": 24745.98,
-      "change_pct": -0.57,
+      "price": 24904.78,
+      "change_pct": -0.45,
       "label": "Nasdaq"
     },
     "vix": {
-      "price": 17.21,
-      "change_pct": -0.81,
+      "price": 16.21,
+      "change_pct": -6.57,
       "label": "VIX"
     },
     "btc": {
-      "price": 47230.92,
-      "change_pct": 3.59,
+      "price": 46948.48,
+      "change_pct": 3.98,
       "label": "BTC"
     }
   },
-  "summary": "미국 MRVL -7.6% → 한미반도체 개장 하방 압력 예상 (-4.7% 전후). US 무드 48/100, KR 무드 53/100."
+  "summary": "미국 NVDA +2.3% → 한미반도체 개장 상방 압력 예상 (+1.9% 전후). US 무드 50/100, KR 무드 53/100."
 }
