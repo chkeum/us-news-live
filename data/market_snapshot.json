@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-24T18:02:31.935192+00:00",
+  "fetched_at": "2026-12-24T22:40:30.477356+00:00",
   "sp500": {
-    "price": 7430.95,
+    "price": 7430.93,
     "change_pct": 1.54,
     "label": "S&P 500"
   },
@@ -11,71 +11,71 @@
     "label": "Nasdaq"
   },
   "dow": {
-    "price": 50539.48,
+    "price": 50539.15,
     "change_pct": 1.52,
     "label": "Dow"
   },
   "vix": {
-    "price": 15.01,
-    "change_pct": -4.27,
+    "price": 14.82,
+    "change_pct": -5.48,
     "label": "VIX"
   },
   "btc": {
-    "price": 49467.16,
-    "change_pct": 5.38,
+    "price": 49102.6,
+    "change_pct": 4.2,
     "label": "BTC"
   },
   "watchlist": {
     "NVDA": {
-      "price": 141.86,
-      "change_pct": 0.75
+      "price": 141.83,
+      "change_pct": 0.72
     },
     "MRVL": {
-      "price": 160.64,
-      "change_pct": -2.39
+      "price": 160.61,
+      "change_pct": -2.41
     },
     "TSLA": {
-      "price": 393.56,
-      "change_pct": -0.12
+      "price": 393.52,
+      "change_pct": -0.13
     },
     "MSTR": {
-      "price": 65.92,
-      "change_pct": 7.34
+      "price": 65.9,
+      "change_pct": 7.31
     },
     "GOOGL": {
-      "price": 292.95,
-      "change_pct": 1.22
+      "price": 292.91,
+      "change_pct": 1.21
     },
     "AMD": {
-      "price": 481.14,
-      "change_pct": -1.33
+      "price": 481.1,
+      "change_pct": -1.34
     },
     "META": {
-      "price": 736.93,
-      "change_pct": 0.92
+      "price": 736.89,
+      "change_pct": 0.91
     },
     "MSFT": {
-      "price": 466.67,
+      "price": 466.63,
       "change_pct": 1.4
     },
     "AMZN": {
-      "price": 274.25,
-      "change_pct": 0.37
+      "price": 274.21,
+      "change_pct": 0.35
     },
     "AVGO": {
-      "price": 398.42,
-      "change_pct": -0.31
+      "price": 398.38,
+      "change_pct": -0.32
     }
   },
   "trending": [
     {
       "ticker": "NVDA",
-      "mentions": 61,
+      "mentions": 65,
       "surge_pct": 0
     },
     {
       "ticker": "TSLA",
-      "mentions": 23,
+      "mentions": 19,
       "surge_pct": 0
     },
     {
@@ -84,42 +84,42 @@
       "surge_pct": 0
     },
     {
-      "ticker": "AMZN",
+      "ticker": "MU",
       "mentions": 16,
       "surge_pct": 0
     },
     {
-      "ticker": "MU",
-      "mentions": 13,
-      "surge_pct": 0
-    },
-    {
       "ticker": "META",
-      "mentions": 13,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "AMD",
-      "mentions": 8,
+      "mentions": 11,
       "surge_pct": 0
     },
     {
       "ticker": "MSFT",
+      "mentions": 10,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "AMZN",
+      "mentions": 9,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "AVGO",
+      "mentions": 8,
+      "surge_pct": 0
+    },
+    {
+      "ticker": "COIN",
       "mentions": 7,
       "surge_pct": 0
     },
     {
       "ticker": "MRVL",
-      "mentions": 6,
-      "surge_pct": 0
-    },
-    {
-      "ticker": "AVGO",
-      "mentions": 6,
+      "mentions": 7,
       "surge_pct": 0
     }
   ],
-  "mood_score": 72,
+  "mood_score": 73,
   "mood": "bullish",
   "mood_summary": "S&P +1.54% · Nasdaq +1.78%"
 }
