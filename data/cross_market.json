@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T03:30:24.215665+00:00",
+  "fetched_at": "2026-12-26T10:29:26.927783+00:00",
   "us_mood_score": 70,
   "kr_mood_score": 50,
   "us_mood": "bullish",
@@ -328,11 +328,23 @@
   ],
   "overnight_digest": [
     {
-      "ticker": "NVDA",
-      "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-      "title_kr": "예측: 역사에 따르면 Nvidia 주식은 다음 수익 보고서 이후에 이러한 움직임을 보일 것입니다.",
+      "ticker": "MU",
+      "title": "Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity.",
+      "title_kr": "마이크론 주가는 실적 후 하락했다. 이것이 구매 기회가 될 수 있는 이유는 다음과 같습니다.",
       "source": "Yahoo",
-      "published_at": "2026-12-25T20:28:02+00:00",
+      "published_at": "2026-12-26T08:20:02+00:00",
+      "category": "earnings",
+      "kr_pairs": [
+        "SK하이닉스",
+        "삼성전자"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Chips Are “Forecast to Have Somewhere Around 80% Growth” Next Year, Says CIO. Micron Can’t Be the One That Misses",
+      "title_kr": "CIO는 칩이 내년에 \"약 80% 정도 성장할 것으로 예상된다\"고 말했습니다. 마이크론은 놓칠 수 없다",
+      "source": "Yahoo",
+      "published_at": "2026-12-26T06:06:11+00:00",
       "category": "earnings",
       "kr_pairs": [
         "SK하이닉스",
@@ -340,27 +352,15 @@
       ]
     },
     {
-      "ticker": "MSFT",
-      "title": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
-      "title_kr": "VIG는 분기별로 지불합니다. WisdomTree의 160억 달러 배당 성장 ETF는 매달 지급되며 2013년 이후 연 평균 약 12.5%를 기록했습니다.",
-      "source": "Yahoo",
-      "published_at": "2026-12-25T17:33:18+00:00",
+      "ticker": "AVGO",
+      "title": "Broadcom's Earnings Growth Is Spectacular, But How Much Is Already Priced In?",
+      "title_kr": "Broadcom의 수익 성장은 눈부시지만 이미 가격은 얼마나 책정되어 있습니까?",
+      "source": "SeekingAlpha",
+      "published_at": "2026-12-25T23:39:16+00:00",
       "category": "earnings",
       "kr_pairs": [
-        "NAVER",
-        "카카오"
-      ]
-    },
-    {
-      "ticker": "ASTS",
-      "title": "AT&T (T) Stock Looks Like A Bargain On Earnings",
-      "title_kr": "AT&T (T) 주식은 수익에 대한 할인처럼 보입니다",
-      "source": "Yahoo",
-      "published_at": "2026-12-25T15:08:27+00:00",
-      "category": "earnings",
-      "kr_pairs": [
-        "한화시스템",
-        "한화에어로스페이스"
+        "한미반도체",
+        "SK하이닉스"
       ]
     }
   ],
@@ -381,8 +381,8 @@
       "label": "VIX"
     },
     "btc": {
-      "price": 49439.5,
-      "change_pct": 0.4,
+      "price": 48950.67,
+      "change_pct": -3.07,
       "label": "BTC"
     }
   },
