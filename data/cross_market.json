@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-30T04:03:54.494149+00:00",
+  "fetched_at": "2026-12-30T11:49:20.122686+00:00",
   "us_mood_score": 41,
-  "kr_mood_score": 45,
+  "kr_mood_score": 58,
   "us_mood": "neutral",
   "kr_mood": "neutral",
   "predictions": [
@@ -48,10 +48,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.72,
       "predicted_kr_pct": -0.89,
-      "actual_kr_pct": -3.98,
+      "actual_kr_pct": -2.42,
       "reason": "HBM3E/HBM4 공급 메인 파트너",
       "us_price": 140.11,
-      "kr_price": 1111000.0
+      "kr_price": 1129000.0
     },
     {
       "us_ticker": "MRVL",
@@ -72,10 +72,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.58,
       "predicted_kr_pct": -0.86,
-      "actual_kr_pct": -3.98,
+      "actual_kr_pct": -2.42,
       "reason": "MI355X용 HBM 공급",
       "us_price": 476.95,
-      "kr_price": 1111000.0
+      "kr_price": 1129000.0
     },
     {
       "us_ticker": "AVGO",
@@ -120,10 +120,10 @@
       "kr_name": "NAVER",
       "beta": 0.42,
       "predicted_kr_pct": -0.67,
-      "actual_kr_pct": -1.71,
+      "actual_kr_pct": -1.52,
       "reason": "Gemini 대비 독립 AI 엔진 HyperCLOVA X",
       "us_price": 285.55,
-      "kr_price": 155000.0
+      "kr_price": 155300.0
     },
     {
       "us_ticker": "NVDA",
@@ -132,10 +132,10 @@
       "kr_name": "삼성전자",
       "beta": 0.52,
       "predicted_kr_pct": -0.64,
-      "actual_kr_pct": -3.09,
+      "actual_kr_pct": -2.54,
       "reason": "HBM 공급사, AI 반도체 연동",
       "us_price": 140.11,
-      "kr_price": 175500.0
+      "kr_price": 176500.0
     },
     {
       "us_ticker": "AVGO",
@@ -144,10 +144,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.42,
       "predicted_kr_pct": -0.64,
-      "actual_kr_pct": -3.98,
+      "actual_kr_pct": -2.42,
       "reason": "네트워킹 반도체 HBM 연동",
       "us_price": 397.98,
-      "kr_price": 1111000.0
+      "kr_price": 1129000.0
     },
     {
       "us_ticker": "MRVL",
@@ -156,10 +156,10 @@
       "kr_name": "SK하이닉스",
       "beta": 0.45,
       "predicted_kr_pct": -0.63,
-      "actual_kr_pct": -3.98,
+      "actual_kr_pct": -2.42,
       "reason": "커스텀 실리콘 테마 연동",
       "us_price": 159.62,
-      "kr_price": 1111000.0
+      "kr_price": 1129000.0
     },
     {
       "us_ticker": "GOOGL",
@@ -168,10 +168,10 @@
       "kr_name": "카카오",
       "beta": 0.35,
       "predicted_kr_pct": -0.56,
-      "actual_kr_pct": 0.8,
+      "actual_kr_pct": 0.96,
       "reason": "국내 AI 플랫폼 경쟁",
       "us_price": 285.55,
-      "kr_price": 31600.0
+      "kr_price": 31650.0
     },
     {
       "us_ticker": "MSTR",
@@ -192,10 +192,10 @@
       "kr_name": "NAVER",
       "beta": 0.38,
       "predicted_kr_pct": -0.37,
-      "actual_kr_pct": -1.71,
+      "actual_kr_pct": -1.52,
       "reason": "AI 인프라 투자 확대 테마",
       "us_price": 722.07,
-      "kr_price": 155000.0
+      "kr_price": 155300.0
     },
     {
       "us_ticker": "MSTR",
@@ -216,10 +216,10 @@
       "kr_name": "LG에너지솔루션",
       "beta": 0.68,
       "predicted_kr_pct": -0.28,
-      "actual_kr_pct": 2.68,
+      "actual_kr_pct": 2.96,
       "reason": "Tesla 4680 셀 공급",
       "us_price": 384.24,
-      "kr_price": 364000.0
+      "kr_price": 365000.0
     },
     {
       "us_ticker": "META",
@@ -240,10 +240,10 @@
       "kr_name": "에코프로비엠",
       "beta": 0.62,
       "predicted_kr_pct": -0.25,
-      "actual_kr_pct": 7.57,
+      "actual_kr_pct": 9.39,
       "reason": "NCA 양극재 공급",
       "us_price": 384.24,
-      "kr_price": 112300.0
+      "kr_price": 114200.0
     }
   ],
   "sector_coupling": [
@@ -265,7 +265,7 @@
         "042700",
         "007660"
       ],
-      "kr_actual_avg_pct": -3.54,
+      "kr_actual_avg_pct": -2.48,
       "beta": 0.65,
       "predicted_kr_avg_pct": -0.92,
       "lag_hours": 8
@@ -284,7 +284,7 @@
         "066970",
         "006400"
       ],
-      "kr_actual_avg_pct": 5.12,
+      "kr_actual_avg_pct": 6.18,
       "beta": 0.58,
       "predicted_kr_avg_pct": -0.24,
       "lag_hours": 8
@@ -303,7 +303,7 @@
         "035420",
         "035720"
       ],
-      "kr_actual_avg_pct": -0.45,
+      "kr_actual_avg_pct": -0.28,
       "beta": 0.38,
       "predicted_kr_avg_pct": -0.28,
       "lag_hours": 8
@@ -328,6 +328,18 @@
   ],
   "overnight_digest": [
     {
+      "ticker": "TSLA",
+      "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+      "title_kr": "Amazon은 2027년을 앞두고 Tom Lee의 최고 Mag 7 베팅으로 Tesla를 축출했습니다. Ron Baron은 Robotaxi당 연간 10만 달러의 매출을 기록했습니다.",
+      "source": "Yahoo",
+      "published_at": "2026-12-30T02:26:27+00:00",
+      "category": "earnings",
+      "kr_pairs": [
+        "LG에너지솔루션",
+        "에코프로비엠"
+      ]
+    },
+    {
       "ticker": "NVDA",
       "title": "Nvidia Is “a True Show Me Story.” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings",
       "title_kr": "Nvidia는 \"진정한 Show Me Story\"입니다. 내년 추정치가 수익에 나타날 때까지 낮은 배수는 상승하지 않을 것입니다",
@@ -350,18 +362,6 @@
         "한미반도체",
         "SK하이닉스"
       ]
-    },
-    {
-      "ticker": "AMD",
-      "title": "1 AI Stock to Buy in January Before Its Earnings Double",
-      "title_kr": "수익이 두 배가 되기 전에 1월에 매수할 AI 주식 1개",
-      "source": "Yahoo",
-      "published_at": "2026-12-29T19:25:02+00:00",
-      "category": "earnings",
-      "kr_pairs": [
-        "SK하이닉스",
-        "한미반도체"
-      ]
     }
   ],
   "macro": {
@@ -376,15 +376,15 @@
       "label": "Nasdaq"
     },
     "vix": {
-      "price": 15.55,
-      "change_pct": 0.78,
+      "price": 15.66,
+      "change_pct": 0.71,
       "label": "VIX"
     },
     "btc": {
-      "price": 47896.38,
-      "change_pct": -2.51,
+      "price": 48787.35,
+      "change_pct": 0.92,
       "label": "BTC"
     }
   },
-  "summary": "미국 NVDA -1.2% → 한미반도체 개장 하방 압력 예상 (-1.1% 전후). US 무드 41/100, KR 무드 45/100."
+  "summary": "미국 NVDA -1.2% → 한미반도체 개장 하방 압력 예상 (-1.1% 전후). US 무드 41/100, KR 무드 58/100."
 }
